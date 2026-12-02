@@ -1,0 +1,46 @@
+# Source copy of the public repository workflow
+# .github/workflows/privacy-gate.yml.
+# GitHub Pages must use the GitHub Actions source. A failed scan stops this
+# job before upload and deploy, so the previous published site stays in place.
+name: privacy gate
+
+on:
+  push:
+    branches: [gh-pages]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject private paths and markers
+        run: python3 tools/privacy/pages_gate.py .
+      - name: Stage the public site without gate machinery
+        run: |
+          mkdir -p _site
+          rsync -a --delete \
+            --exclude '.git' \
+            --exclude '.github/' \
+            --exclude 'tools/' \
+            --exclude '_site/' \
+            ./ _site/
+          python3 tools/privacy/pages_gate.py _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
