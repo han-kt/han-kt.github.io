@@ -3,26 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mobility &amp; Driver Digital Twins — Research — Kyungtae (KT) Han</title>
-    <meta name="description" content="Digital twins of drivers, vehicles, and traffic on a cloud–edge–device architecture, used to learn personalized driving behavior for driver assistance such as adaptive cruise control, lane-change prediction, and distraction recognition.">
+    <title>Mobility Digital Twins and Cooperative Systems — Research — Kyungtae (KT) Han</title>
+    <meta name="description" content="Shared digital representations of people, vehicles, and traffic that help connected vehicles coordinate, studied in simulation, with prototypes, and in field experiments.">
     <link rel="canonical" href="https://han-kt.github.io/research/digital-twin/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kyungtae (KT) Han">
-    <meta property="og:title" content="Mobility &amp; Driver Digital Twins — Research — Kyungtae (KT) Han">
-    <meta property="og:description" content="Digital twins of drivers, vehicles, and traffic on a cloud–edge–device architecture, used to learn personalized driving behavior for driver assistance such as adaptive cruise control, lane-change prediction, and distraction recognition.">
+    <meta property="og:title" content="Mobility Digital Twins and Cooperative Systems — Research — Kyungtae (KT) Han">
+    <meta property="og:description" content="Shared digital representations of people, vehicles, and traffic that help connected vehicles coordinate, studied in simulation, with prototypes, and in field experiments.">
     <meta property="og:url" content="https://han-kt.github.io/research/digital-twin/">
     <meta property="og:image" content="https://han-kt.github.io/images/KyungtaeHan_850x850.jpg">
     <meta name="twitter:card" content="summary">
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
-    <link rel="stylesheet" href="/css/site.css?v=1794442067">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#030712" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;9&#39; fill=&#39;%23172554&#39;/%3E%3Ctext x=&#39;32&#39; y=&#39;42&#39; text-anchor=&#39;middle&#39; font-family=&#39;Inter,Helvetica,Arial,sans-serif&#39; font-size=&#39;27&#39; font-weight=&#39;600&#39; letter-spacing=&#39;-0.5&#39; fill=&#39;%23ffffff&#39;%3EKH%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="/css/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/site.css?v=1796230171">
     <script>
         try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
     </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEG5GDGV8P"></script>
     <script>
+    (function () {
+        if (['localhost', '127.0.0.1', '[::1]', '::1'].indexOf(location.hostname) !== -1) return;
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-GEG5GDGV8P';
+        document.head.appendChild(script);
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
@@ -30,186 +35,231 @@
             window['ga-disable-G-GEG5GDGV8P'] = true;
             gtag('consent', 'update', { 'analytics_storage': 'denied' });
         }
-        gtag('config', 'G-GEG5GDGV8P', {'anonymize_ip': true});
+        gtag('config', 'G-GEG5GDGV8P', {"anonymize_ip": true});
+    })();
     </script>
+
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white">
-    <header id="header" class="fixed top-0 w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-700 z-50 transition-transform duration-200">
-        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main">
-            <div class="flex justify-between items-center h-16">
-                <a href="/" class="text-xl font-semibold text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Kyungtae Han</a>
-                <div class="hidden md:flex items-center space-x-1">
-                    <a href="/#research" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-blue-600 dark:text-blue-400" aria-current="page">Research</a>
-                    <a href="/publications.html" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Publications</a>
-                    <a href="/#teaching" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Teaching</a>
-                    <a href="/#service" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Service</a>
-                    <a href="/#news" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">News</a>
-                    <a href="/#contact" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Contact</a>
-                </div>
-                <div class="flex items-center space-x-3">
-                    <button id="theme-toggle" type="button" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle dark mode">
-                        <i class="fas fa-moon text-gray-600 dark:text-gray-300" aria-hidden="true"></i>
+<body class="site-body">
+    <a href="#content-start" class="skip-link">Skip to content</a>
+    <header id="header" class="site-header fixed top-0 w-full z-50 border-b border-gray-200 bg-white/95 backdrop-blur-sm dark:border-gray-800 dark:bg-gray-950/95">
+        <nav class="page-shell" aria-label="Main">
+            <div class="flex h-14 items-center justify-between gap-6">
+                <a href="/" class="text-base font-semibold tracking-tight text-gray-950 dark:text-white">Kyungtae Han</a>
+                <div class="flex items-center gap-1 sm:gap-2">
+                    <ul class="mr-2 hidden items-center gap-7 md:flex">
+                        <li><a href="/#research" class="nav-link" aria-current="page">Research</a></li>
+                        <li><a href="/publications.html" class="nav-link">Publications</a></li>
+                        <li><a href="/#news" class="nav-link">Updates</a></li>
+                        <li><a href="/#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <button id="theme-toggle" type="button" class="icon-button" aria-label="Switch to dark mode" aria-pressed="false">
+                        <span class="dark:hidden"><svg class="h-[1.1rem] w-[1.1rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg></span>
+                        <span class="hidden dark:inline"><svg class="h-[1.1rem] w-[1.1rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></span>
                     </button>
-                    <button id="mobile-menu-btn" type="button" class="block md:hidden p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-                        <i class="fas fa-bars text-gray-600 dark:text-gray-300" aria-hidden="true"></i>
+                    <button id="mobile-menu-btn" type="button" class="icon-button md:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                     </button>
                 </div>
             </div>
-            <div id="mobile-menu" class="hidden md:hidden">
-                <div class="px-2 pt-2 pb-3 space-y-1 bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
-                    <a href="/#research" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Research</a>
-                    <a href="/publications.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Publications</a>
-                    <a href="/#teaching" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Teaching</a>
-                    <a href="/#service" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Service</a>
-                    <a href="/#news" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">News</a>
-                    <a href="/#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Contact</a>
-                </div>
+            <div id="mobile-menu" class="hidden md:hidden border-t border-gray-200 pb-3 pt-2 dark:border-gray-800">
+                <ul>
+                    <li><a href="/#research" class="block py-2.5 text-base text-gray-800 dark:text-gray-200" aria-current="page">Research</a></li>
+                    <li><a href="/publications.html" class="block py-2.5 text-base text-gray-800 dark:text-gray-200">Publications</a></li>
+                    <li><a href="/#news" class="block py-2.5 text-base text-gray-800 dark:text-gray-200">Updates</a></li>
+                    <li><a href="/#contact" class="block py-2.5 text-base text-gray-800 dark:text-gray-200">Contact</a></li>
+                </ul>
             </div>
         </nav>
     </header>
+    <span id="content-start" tabindex="-1" class="content-start"></span>
 
-    <main class="pt-16">
-        <section class="pt-14 pb-10 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <nav aria-label="Breadcrumb" class="text-sm text-gray-500 dark:text-gray-400 mb-4">
-                    <a href="/#research" class="hover:text-blue-600 dark:hover:text-blue-400">Research</a>
-                    <span aria-hidden="true"> / </span>
-                    <span>Research area</span>
-                </nav>
-                <h1 class="text-3xl md:text-4xl font-semibold text-gray-900 dark:text-white mb-4 text-balance">Mobility &amp; Driver Digital Twins</h1>
-                <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">Driver-assistance systems are usually tuned for an average driver, while individual drivers differ in car following, lane changes, and stop-or-go decisions. This work asks how to keep synchronized models of drivers, vehicles, and traffic, and how to use them to predict and accommodate individual behavior. It develops digital-twin frameworks on a cloud–edge–device architecture and learns personalized driver models within them.</p>
-            </div>
-        </section>
-
-        <section class="py-10 bg-white dark:bg-gray-900" aria-labelledby="themes">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="themes" class="text-xl font-semibold text-gray-900 dark:text-white mb-6">Main themes</h2>
-                <ol class="space-y-6">
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Mobility Digital Twin architecture</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">A data-driven cloud–edge–device architecture with human, vehicle, and traffic digital twins, demonstrated through a personalized adaptive cruise control case study.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Wang2022IOT" class="hover:text-blue-600 dark:hover:text-blue-400" title="Mobility Digital Twin: Concept, Architecture, Case Study, and Future Challenges">Wang et al., IEEE IoT-J 2022</a></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Driver digital twins</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">Online prediction of an individual driver&#39;s lane-change behavior and online recognition of distracted driving.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Liao2023IOTJ" class="hover:text-blue-600 dark:hover:text-blue-400" title="Driver Digital Twin for Online Prediction of Personalized Lane-Change Behavior">Liao et al., IEEE IoT-J 2023</a> · <a href="#Ma2024TIV" class="hover:text-blue-600 dark:hover:text-blue-400" title="Driver Digital Twin for Online Recognition of Distracted Driving Behaviors">Ma et al., IEEE T-IV 2024</a></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Personalized car following</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">Gaussian-process models of individual car-following behavior learned from naturalistic driving data and combined with a predictive safety filter for personalized adaptive cruise control.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Wang2022TITS" class="hover:text-blue-600 dark:hover:text-blue-400" title="Gaussian Process-Based Personalized Adaptive Cruise Control">Wang et al., IEEE T-ITS 2022</a> · <a href="https://ieeexplore.ieee.org/document/9564498" class="hover:text-blue-600 dark:hover:text-blue-400" title="Personalized adaptive cruise control via Gaussian process regression" target="_blank" rel="noopener">Wang et al., IEEE ITSC 2021</a></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Personalization and trust</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">A review of personalization in driving behavior covering datasets, modeling, and validation; prediction of personalized stop-or-go decisions in dilemma zones; and planning for automated vehicles that accounts for human trust.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Liao2024TIV" class="hover:text-blue-600 dark:hover:text-blue-400" title="A Review of Personalization in Driving Behavior: Dataset, Modeling, and Validation">Liao et al., IEEE T-IV 2025</a> · <a href="#Qin2025RAL" class="hover:text-blue-600 dark:hover:text-blue-400" title="Investigating Personalized Driving Behaviors in Dilemma Zones: Analysis and Prediction of Stop-or-Go Decisions">Qin et al., IEEE RA-L 2025</a> · <a href="https://dl.acm.org/doi/10.1145/3561059" class="hover:text-blue-600 dark:hover:text-blue-400" title="Planning for Automated Vehicles with Human Trust" target="_blank" rel="noopener">Sheng et al., ACM TCPS 2022</a></p>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <section class="pb-10 bg-white dark:bg-gray-900" aria-labelledby="validation">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="validation" class="text-xl font-semibold text-gray-900 dark:text-white mb-5">Systems and validation</h2>
-                <ul class="space-y-3 list-disc pl-5 text-gray-800 dark:text-gray-200">
-                    <li>Learning-based models of driver speed-tracking error for advisory speed assistance, tested with 17 drivers on a Unity game-engine driving simulator and further validated in a field implementation. <span class="text-sm text-gray-500 dark:text-gray-400">(<a href="https://ieeexplore.ieee.org/document/9084240" class="hover:text-blue-600 dark:hover:text-blue-400" title="Driver Behavior Modeling Using Game Engine and Real Vehicle: A Learning-Based Approach" target="_blank" rel="noopener">Wang et al., IEEE T-IV 2020</a>)</span></li>
-                    <li>Digital-twin simulation of connected and automated vehicles with the Unity game engine (Best Application Award). <span class="text-sm text-gray-500 dark:text-gray-400">(<a href="https://ieeexplore.ieee.org/document/9540074" class="hover:text-blue-600 dark:hover:text-blue-400" title="Digital twin simulation of connected and automated vehicles with the Unity game engine" target="_blank" rel="noopener">Wang et al., IEEE DTPI 2021</a>)</span></li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="py-12 bg-gray-50 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700" aria-labelledby="publications">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="publications" class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Representative publications</h2>
-                <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">A curated selection. Citations above link to each paper; see the <a href="/publications.html" class="text-blue-600 dark:text-blue-400 hover:underline">full publication list</a> for all work.</p>
-                <div class="space-y-4">
-                    <div id="Wang2022IOT" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE IoT-J</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2022</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Mobility Digital Twin: Concept, Architecture, Case Study, and Future Challenges</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">Z. Wang, R. Gupta, <strong>K. Han</strong>, H. Wang, A. Ganlath, N. Ammar, and P. Tiwari</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE Internet of Things Journal, vol. 9, no. 18, pp. 17452–17467</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/9724183" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://www.researchgate.net/publication/358970927_Mobility_Digital_Twin_Concept_Architecture_Case_Study_and_Future_Challenges" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Liao2023IOTJ" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE IoT-J</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2023</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Driver Digital Twin for Online Prediction of Personalized Lane-Change Behavior</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">X. Liao, X. Zhao, Z. Wang, Z. Zhao, <strong>K. Han</strong>, R. Gupta, M. Barth, and G. Wu</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE Internet of Things Journal, vol. 10, no. 15, pp. 13235–13246</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://arxiv.org/abs/2211.01294" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://arxiv.org/pdf/2211.01294.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Ma2024TIV" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE T-IV</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2024</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Driver Digital Twin for Online Recognition of Distracted Driving Behaviors</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">Y. Ma, R. Du, A. Abdelraouf, <strong>K. Han</strong>, R. Gupta, and Z. Wang</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE Transactions on Intelligent Vehicles, vol. 9, no. 2, pp. 3168–3180</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/10398504" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a>    </div>
-</article></div>
-                    <div id="Wang2022TITS" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE T-ITS</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2022</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Gaussian Process-Based Personalized Adaptive Cruise Control</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">Y. Wang, Z. Wang, <strong>K. Han</strong>, P. Tiwari, and D. Work</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE Transactions on Intelligent Transportation Systems, vol. 23, no. 11, pp. 21178–21189</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/9774935" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://www.researchgate.net/publication/360584831_Gaussian_Process-Based_Personalized_Adaptive_Cruise_Control" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Liao2024TIV" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE T-IV</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2025</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">A Review of Personalization in Driving Behavior: Dataset, Modeling, and Validation</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">X. Liao, Z. Zhao, M. Barth, A. Abdelraouf, R. Gupta, <strong>K. Han</strong>, J. Ma, and G. Wu</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE Transactions on Intelligent Vehicles, vol. 10, no. 2, pp. 1241–1262</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/10591381" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="/publications/24_TIV/Liao2024TIV.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Qin2025RAL" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE RA-L</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2025</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Investigating Personalized Driving Behaviors in Dilemma Zones: Analysis and Prediction of Stop-or-Go Decisions</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">Z. Qin, S. Li, C. Wei, G. Wu, M. Barth, A. Abdelraouf, R. Gupta, and <strong>K. Han</strong></p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE Robotics and Automation Letters, vol. 10, no. 10, pp. 10035–10042</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/11122292" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://arxiv.org/pdf/2405.03873.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
+    <main id="main-content" tabindex="-1" class="site-main">
+        <article>
+            <header class="page-shell pt-14 pb-12 md:pt-20 md:pb-14" aria-labelledby="area-heading">
+                <p class="eyebrow"><a href="/#research" class="hover:underline underline-offset-[3px]">Research</a></p>
+                <h1 id="area-heading" class="page-title mt-3 measure-wide">Mobility Digital Twins and Cooperative Systems</h1>
+                <div class="measure mt-7 stack-paragraphs">
+                    <p class="lead">How can a shared digital picture of people, vehicles, and traffic help vehicles coordinate? I initiated and led the Mobility Digital Twin research program at Toyota InfoTech Labs to study this question with university collaborators.</p>
+                    <p class="body-copy">The program organized human, vehicle, and traffic twins on a cloud–edge architecture and used them for cooperative maneuvers such as ramp merging, intersection crossing, and platooning. We tested these ideas in Unity–SUMO co-simulation, with prototype vehicles, and in a controlled field study in which passenger vehicles received ramp-merging advice over a cellular vehicle-to-cloud link.</p>
                 </div>
-                <p class="mt-8">
-                    <a href="/publications.html" class="inline-flex items-center gap-2 px-5 py-2.5 border border-blue-600 dark:border-blue-400 text-blue-600 dark:text-blue-400 rounded-lg text-sm font-medium hover:bg-blue-600 hover:text-white dark:hover:bg-blue-500 dark:hover:text-white transition-colors">Full publication list <span aria-hidden="true">&rarr;</span></a>
-                </p>
-            </div>
-        </section>
+            </header>
 
-        <section class="py-10 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800" aria-labelledby="other-areas">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="other-areas" class="text-sm font-semibold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-4">Other research areas</h2>
-                <ul class="flex flex-wrap gap-x-6 gap-y-2">
-                    <li><a href="/research/generative-ai/" class="text-blue-600 dark:text-blue-400 hover:underline">Multimodal Scene Understanding &amp; Language-Guided Driving</a></li>
-                    <li><a href="/research/connected-autonomous-vehicles/" class="text-blue-600 dark:text-blue-400 hover:underline">Cooperative Driving Automation &amp; V2X</a></li>
-                    <li><a href="/research/edge-computing/" class="text-blue-600 dark:text-blue-400 hover:underline">Vehicular Edge Computing &amp; Networking</a></li>
-                    <li><a href="/research/energy-efficient-computing/" class="text-blue-600 dark:text-blue-400 hover:underline">Energy- and Resource-Efficient Computing</a></li>
+            <section class="section-rule" aria-labelledby="themes">
+                <div class="page-shell py-12 md:py-16">
+                    <h2 id="themes" class="section-title scroll-mt-20">Research Highlights</h2>
+                    <ol class="measure-wide mt-8">
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+                            <h3 class="item-title measure">Cooperative ramp merging with connected digital twins</h3>
+                            <p class="body-copy measure mt-2">Vehicle and driver digital twins provide ramp-merging advice over cellular vehicle-to-cloud links. A related game-theoretic method handles mixed automated and human-driven traffic and was studied in Unity–SUMO co-simulation.</p>
+<p class="meta-faint measure mt-2"><a href="#Liao2022TITS" class="link-quiet" title="Cooperative Ramp Merging Design and Field Implementation: A Digital Twin Approach Based on Vehicle-to-Cloud Communication">Liao et al., IEEE T-ITS 2022</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="#Liao2022TSMCS" class="link-quiet" title="Game Theory-Based Ramp Merging for Mixed Traffic With Unity-SUMO Co-Simulation">Liao et al., IEEE T-SMC 2022</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://saemobilus.sae.org/content/12-02-02-0008/" class="link-quiet" title="Cooperative Ramp Merging System: Agent-Based Modeling and Simulation Using Game Engine" target="_blank" rel="noopener">Wang et al., SAE JCAV 2019</a></p>                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+                            <h3 class="item-title measure">Cooperative intersections and roundabouts</h3>
+                            <p class="body-copy measure mt-2">Digital-twin-assisted methods extend cooperative driving to non-signalized intersections and roundabouts, evaluated in simulation and co-simulation.</p>
+<p class="meta-faint measure mt-2"><a href="#Wang2022TIV_2" class="link-quiet" title="Digital Twin-Assisted Cooperative Driving at Non-Signalized Intersections">Wang et al., IEEE T-IV 2022</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/10485543" class="link-quiet" title="Digital Twin-Based Cooperative Driving at Roundabouts for Connected and Automated Vehicles" target="_blank" rel="noopener">Li et al., IEEE FISTS 2024</a></p>                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+                            <h3 class="item-title measure">Architecture and experimental platforms</h3>
+                            <p class="body-copy measure mt-2">Mobility Digital Twin organizes human, vehicle, and traffic twins on a cloud–edge–device architecture, with personalized adaptive cruise control as its case study. Unity and Unity–SUMO platforms support simulation and co-simulation of connected vehicles and mixed traffic.</p>
+<p class="meta-faint measure mt-2"><a href="#Wang2022IOT" class="link-quiet" title="Mobility Digital Twin: Concept, Architecture, Case Study, and Future Challenges">Wang et al., IEEE IoT-J 2022</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/9540074" class="link-quiet" title="Digital twin simulation of connected and automated vehicles with the Unity game engine" target="_blank" rel="noopener">Wang et al., IEEE DTPI 2021</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="#Zhao2022SAE" class="link-quiet" title="Co-Simulation Platform for Modeling and Evaluating Connected and Automated Vehicles in Mixed Traffic">Zhao et al., SAE JCAV 2022</a></p>                            <div class="mt-8"><figure class="site-figure research-visual" data-visual-id="mobility-driver-scoring-field" data-visual-type="published-figure" style="max-width: 760px">
+    <div class="site-figure__frame site-figure__frame--bare">
+        <a href="/images/research/mobility-driver-scoring-field.png" class="site-figure__zoom" data-figure-zoom aria-label="Enlarge figure: Published road-view demonstration of cloud-based driver scoring in Mountain View, with safety, comfort, eco, overall, trip, cloud, and speed indicators.">
+            <img src="/images/research/mobility-driver-scoring-field.png" alt="Published road-view demonstration of cloud-based driver scoring in Mountain View, with safety, comfort, eco, overall, trip, cloud, and speed indicators." width="998" height="445" loading="lazy" decoding="async" class="site-figure__image">
+        </a>
+    </div>
+    <figcaption>
+        <p class="text-gray-700 dark:text-gray-300">A Mobility Digital Twin road demonstration in Mountain View, California: safety, comfort, and eco-driving scores are computed in the cloud and shown in the car.</p>
+<p class="site-figure__credit">From Z. Wang et al., IEEE IoT Journal, 2022 · © 2022 IEEE</p>        <div class="site-figure__credit flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <a href="/images/research/mobility-driver-scoring-field.png" class="link-quiet" data-figure-zoom>Enlarge<span class="sr-only"> figure</span></a>
+            <details class="site-figure__details [&[open]]:basis-full">
+                <summary>Source details</summary>
+                <p class="mt-1">Z. Wang et al., Mobility Digital Twin: Concept, Architecture, Case Study, and Future Challenges, IEEE IoT Journal (2022), Figure 3. DOI: 10.1109/JIOT.2022.3156028. © 2022 IEEE. Extracted from author manuscript; labels unchanged. Reused for the coauthor&#39;s personal academic use; no IEEE endorsement.                    <a href="https://han-kt.github.io/publications/22_IoTJ/wang22iotj.pdf" class="link-academic" target="_blank" rel="noopener">Source<span class="sr-only"> for this figure</span></a><span class="link-sep" aria-hidden="true"></span><a href="https://ecopyright.ieee.org/ECTT/popups/ieee_retainedrights.jsp" class="link-academic" target="_blank" rel="noopener">IEEE author-retained rights (not an open license)</a></p>
+            </details>
+        </div>
+    </figcaption>
+</figure>
+</div>
+                            <div class="mt-8"><figure class="site-figure research-visual" data-visual-id="mobility-system-overview" data-visual-type="original-explanation" style="max-width: 440px">
+    <div class="site-figure__frame site-figure__frame--bare">
+        <a href="/images/research/mobility-system-explanation.svg" class="site-figure__zoom" data-figure-zoom aria-label="Enlarge figure: Observations from people, vehicles, and traffic update digital counterparts in cloud and edge computing; digital services return guidance and assistance.">
+            <img src="/images/research/mobility-system-explanation.svg" alt="Observations from people, vehicles, and traffic update digital counterparts in cloud and edge computing; digital services return guidance and assistance." width="760" height="880" loading="lazy" decoding="async" class="site-figure__image">
+        </a>
+    </div>
+    <figcaption>
+        <p class="text-gray-700 dark:text-gray-300">In the Mobility Digital Twin, observations of people, vehicles, and traffic update their digital counterparts, which return guidance and assistance.</p>
+<p class="site-figure__credit">Simplified diagram based on Z. Wang et al., IEEE IoT Journal, 2022</p>        <div class="site-figure__credit flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <a href="/images/research/mobility-system-explanation.svg" class="link-quiet" data-figure-zoom>Enlarge<span class="sr-only"> figure</span></a>
+            <details class="site-figure__details [&[open]]:basis-full">
+                <summary>Source details</summary>
+                <p class="mt-1">Explanatory diagram drawn for this website, based on Z. Wang et al., Mobility Digital Twin: Concept, Architecture, Case Study, and Future Challenges, IEEE Internet of Things Journal (2022). It is not a reproduction of a published figure.                    <a href="https://doi.org/10.1109/JIOT.2022.3156028" class="link-academic" target="_blank" rel="noopener">Source<span class="sr-only"> for this figure</span></a></p>
+            </details>
+        </div>
+    </figcaption>
+</figure>
+</div>
+                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+                            <h3 class="item-title measure">Identifying senders and estimating motion over imperfect links</h3>
+                            <p class="body-copy measure mt-2">V2V sender identification associates messages with surrounding vehicles, while motion estimation accounts for communication delay and packet loss.</p>
+<p class="meta-faint measure mt-2"><a href="https://ieeexplore.ieee.org/document/8746463" class="link-quiet" title="Vehicle-to-vehicle message sender identification for co-operative driver assistance systems" target="_blank" rel="noopener">Kobayashi et al., IEEE VTC 2019</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://www.google.com/url?q=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F348430322_Motion_Estimation_of_Connected_and_Automated_Vehicles_under_Communication_Delay_and_Packet_Loss_of_V2X_Communications&amp;amp;sa=D&amp;amp;sntz=1&amp;amp;usg=AOvVaw2PC9CSYR_cFbVIoSCxf7Qa" class="link-quiet" title="Motion estimation of connected and automated vehicles under communication delay and packet loss of V2X communications" target="_blank" rel="noopener">Wang et al., SAE WCX 2021</a></p>                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+                            <h3 class="item-title measure">Cooperative control and exchanged intent</h3>
+                            <p class="body-copy measure mt-2">Lookup-table consensus coordinates longitudinal control, and a prototype-vehicle study examines platooning with communicated intent. Edge-assisted misbehavior detection addresses a further vulnerability in platoon coordination.</p>
+<p class="meta-faint measure mt-2"><a href="https://ieeexplore.ieee.org/document/8815239" class="link-quiet" title="Lookup table-based consensus algorithm for real-time longitudinal motion control of connected and automated vehicles" target="_blank" rel="noopener">Wang et al., ACC 2019</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="#Sharma2026INFOCOM" class="link-quiet" title="Using Intent Communication to Enhance Platooning: Validation with Prototype Vehicles">Sharma et al., IEEE INFOCOM 2026 (poster)</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/9062782" class="link-quiet" title="Edge assisted misbehavior detection for platoons" target="_blank" rel="noopener">Kan et al., IEEE VNC 2019</a></p>                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+                            <h3 class="item-title measure">Making connected information available to drivers</h3>
+                            <p class="body-copy measure mt-2">Augmented-reality assistance explores how connected-vehicle information can be presented to the driver.</p>
+<p class="meta-faint measure mt-2"><a href="https://ieeexplore.ieee.org/document/9283462" class="link-quiet" title="Augmented reality-based advanced driver-assistance system for connected vehicles" target="_blank" rel="noopener">Wang et al., IEEE SMC 2020</a></p>                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="section-rule" aria-labelledby="publications">
+                <div class="page-shell py-12 md:py-16">
+                    <h2 id="publications" class="section-title scroll-mt-20">Representative Publications</h2>
+                    <ol class="pub-list measure-wide mt-8">
+                        <li class="pub-item" id="Liao2022TITS">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE T-ITS</p>
+<p class="text-gray-500 dark:text-gray-400">2022</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE T-ITS</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2022</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/9502522" class="title-link" target="_blank" rel="noopener">Cooperative Ramp Merging Design and Field Implementation: A Digital Twin Approach Based on Vehicle-to-Cloud Communication</a></p>
+            <p class="pub-entry__authors">X. Liao, Z. Wang, X. Zhao, <strong>K. Han</strong>, P. Tiwari, M. Barth, and G. Wu</p>
+<p class="pub-entry__venue-full">IEEE Transactions on Intelligent Transportation Systems, vol. 23, no. 5, pp. 4490–4500</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/9502522" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://www.researchgate.net/publication/346693247_Cooperative_Ramp_Merging_Design_and_Field_Implementation_A_Digital_Twin_Approach_Based_on_Vehicle-to-Cloud_Communication" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Wang2022IOT">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE IoT-J</p>
+<p class="text-gray-500 dark:text-gray-400">2022</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE IoT-J</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2022</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/9724183" class="title-link" target="_blank" rel="noopener">Mobility Digital Twin: Concept, Architecture, Case Study, and Future Challenges</a></p>
+            <p class="pub-entry__authors">Z. Wang, R. Gupta, <strong>K. Han</strong>, H. Wang, A. Ganlath, N. Ammar, and P. Tiwari</p>
+<p class="pub-entry__venue-full">IEEE Internet of Things Journal, vol. 9, no. 18, pp. 17452–17467</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/9724183" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://www.researchgate.net/publication/358970927_Mobility_Digital_Twin_Concept_Architecture_Case_Study_and_Future_Challenges" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Liao2022TSMCS">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE T-SMC</p>
+<p class="text-gray-500 dark:text-gray-400">2022</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE T-SMC</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2022</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/9646262" class="title-link" target="_blank" rel="noopener">Game Theory-Based Ramp Merging for Mixed Traffic With Unity-SUMO Co-Simulation</a></p>
+            <p class="pub-entry__authors">X. Liao, X. Zhao, Z. Wang, <strong>K. Han</strong>, P. Tiwari, M. Barth, and G. Wu</p>
+<p class="pub-entry__venue-full">IEEE Transactions on Systems, Man, and Cybernetics: Systems, vol. 52, no. 9, pp. 5746–5757</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/9646262" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://www.researchgate.net/publication/348137663_Game_Theory-Based_Ramp_Merging_for_Mixed_Traffic_With_Unity-SUMO_Co-Simulation" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Wang2022TIV_2">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE T-IV</p>
+<p class="text-gray-500 dark:text-gray-400">2022</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE T-IV</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2022</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/9497693" class="title-link" target="_blank" rel="noopener">Digital Twin-Assisted Cooperative Driving at Non-Signalized Intersections</a></p>
+            <p class="pub-entry__authors">Z. Wang, <strong>K. Han</strong>, and P. Tiwari</p>
+<p class="pub-entry__venue-full">IEEE Transactions on Intelligent Vehicles, vol. 7, no. 2, pp. 198–209</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/9497693" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://www.researchgate.net/publication/351076216_Digital_Twin-Assisted_Cooperative_Driving_at_Non-Signalized_Intersections" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Zhao2022SAE">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">SAE JCAV</p>
+<p class="text-gray-500 dark:text-gray-400">2022</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">SAE JCAV</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2022</p>
+            <p class="pub-entry__title"><a href="https://saemobilus.sae.org/content/12-05-04-0025/" class="title-link" target="_blank" rel="noopener">Co-Simulation Platform for Modeling and Evaluating Connected and Automated Vehicles in Mixed Traffic</a></p>
+            <p class="pub-entry__authors">X. Zhao, X. Liao, G. Wu, M. Barth, Z. Wang, <strong>K. Han</strong>, and P. Tiwari</p>
+<p class="pub-entry__venue-full">SAE International Journal of Connected and Automated Vehicles, vol. 5, no. 4, pp. 313–326</p>            <p class="pub-entry__links"><a href="https://saemobilus.sae.org/content/12-05-04-0025/" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://www.researchgate.net/publication/356325538_Co-Simulation_Platform_for_Modeling_and_Evaluating_Connected_and_Automated_Vehicles_and_Human_Behavior_in_Mixed_Traffic" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Sharma2026INFOCOM">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE INFOCOM</p>
+<p class="text-gray-500 dark:text-gray-400">2026</p><p class="mt-0.5 text-gray-500 dark:text-gray-400">Poster</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE INFOCOM</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2026<span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>Poster</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/11571305" class="title-link" target="_blank" rel="noopener">Using Intent Communication to Enhance Platooning: Validation with Prototype Vehicles</a></p>
+            <p class="pub-entry__authors">S. Sharma, A. Moradipari, S. Avedisov, …, <strong>K. Han</strong>, …, and O. Altintas</p>
+<p class="pub-entry__venue-full">IEEE INFOCOM 2026, Tokyo, Japan</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/11571305" class="link-academic" target="_blank" rel="noopener">View paper</a></p>
+        </div>
+    </article>
+</li>
+                    </ol>
+                    <p class="mt-8 text-sm"><a href="/publications.html" class="link-academic">Complete publication list</a></p>
+                </div>
+            </section>
+        </article>
+
+        <nav class="section-rule" aria-labelledby="other-areas">
+            <div class="page-shell py-10">
+                <h2 id="other-areas" class="minor-title">Other Research Areas</h2>
+                <ul class="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-[0.9375rem]">
+                    <li><a href="/research/generative-ai/" class="link-academic">Generative and Agentic AI</a></li>
+                    <li><a href="/research/connected-autonomous-vehicles/" class="link-academic">Human-Centered AI</a></li>
+                    <li><a href="/research/edge-computing/" class="link-academic">Efficient Computing and Edge AI</a></li>
+                    <li><a href="/research/energy-efficient-computing/" class="link-academic">Energy- and Resource-Efficient Computing</a></li>
                 </ul>
             </div>
-        </section>
+        </nav>
     </main>
 
-    <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 py-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
-                <p>&copy; 2026 Kyungtae (KT) Han</p>
-                <div class="flex flex-wrap items-center gap-5">
-                    <a href="mailto:kt.han@toyota.com" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Email</a>
-                    <a href="https://scholar.google.com/citations?hl=en&amp;user=MejLLHgAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Google Scholar</a>
-                    <a href="https://www.linkedin.com/in/kthan" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">LinkedIn</a>
-                </div>
-            </div>
+    <footer class="border-t border-gray-200 py-8 dark:border-gray-800">
+        <div class="page-shell flex flex-col gap-2 text-sm text-gray-600 dark:text-gray-400 sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; 2026 Kyungtae (KT) Han</p>
+            <p><a href="/" class="link-quiet">Home</a><span class="link-sep" aria-hidden="true"></span><a href="/publications.html" class="link-quiet">Publications</a></p>
         </div>
     </footer>
-    <script src="/js/site.js?v=1794442067"></script>
+    <script src="/js/site.js?v=1796230171"></script>
 </body>
 </html>

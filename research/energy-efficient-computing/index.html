@@ -4,25 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Energy- and Resource-Efficient Computing — Research — Kyungtae (KT) Han</title>
-    <meta name="description" content="A long-running thread on obtaining acceptable accuracy, latency, and safety from limited energy and compute budgets, from fixed-point signal processing and low-power platforms to on-device AI.">
+    <meta name="description" content="Earlier research on fixed-point signal processing, display-subsystem energy, interconnect-interference identification, and system-level power modeling.">
     <link rel="canonical" href="https://han-kt.github.io/research/energy-efficient-computing/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kyungtae (KT) Han">
     <meta property="og:title" content="Energy- and Resource-Efficient Computing — Research — Kyungtae (KT) Han">
-    <meta property="og:description" content="A long-running thread on obtaining acceptable accuracy, latency, and safety from limited energy and compute budgets, from fixed-point signal processing and low-power platforms to on-device AI.">
+    <meta property="og:description" content="Earlier research on fixed-point signal processing, display-subsystem energy, interconnect-interference identification, and system-level power modeling.">
     <meta property="og:url" content="https://han-kt.github.io/research/energy-efficient-computing/">
     <meta property="og:image" content="https://han-kt.github.io/images/KyungtaeHan_850x850.jpg">
     <meta name="twitter:card" content="summary">
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
-    <link rel="stylesheet" href="/css/site.css?v=1794442067">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#030712" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;9&#39; fill=&#39;%23172554&#39;/%3E%3Ctext x=&#39;32&#39; y=&#39;42&#39; text-anchor=&#39;middle&#39; font-family=&#39;Inter,Helvetica,Arial,sans-serif&#39; font-size=&#39;27&#39; font-weight=&#39;600&#39; letter-spacing=&#39;-0.5&#39; fill=&#39;%23ffffff&#39;%3EKH%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="/css/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/site.css?v=1796230171">
     <script>
         try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
     </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEG5GDGV8P"></script>
     <script>
+    (function () {
+        if (['localhost', '127.0.0.1', '[::1]', '::1'].indexOf(location.hostname) !== -1) return;
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-GEG5GDGV8P';
+        document.head.appendChild(script);
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
@@ -30,182 +35,205 @@
             window['ga-disable-G-GEG5GDGV8P'] = true;
             gtag('consent', 'update', { 'analytics_storage': 'denied' });
         }
-        gtag('config', 'G-GEG5GDGV8P', {'anonymize_ip': true});
+        gtag('config', 'G-GEG5GDGV8P', {"anonymize_ip": true});
+    })();
     </script>
+
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white">
-    <header id="header" class="fixed top-0 w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-700 z-50 transition-transform duration-200">
-        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main">
-            <div class="flex justify-between items-center h-16">
-                <a href="/" class="text-xl font-semibold text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Kyungtae Han</a>
-                <div class="hidden md:flex items-center space-x-1">
-                    <a href="/#research" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-blue-600 dark:text-blue-400" aria-current="page">Research</a>
-                    <a href="/publications.html" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Publications</a>
-                    <a href="/#teaching" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Teaching</a>
-                    <a href="/#service" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Service</a>
-                    <a href="/#news" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">News</a>
-                    <a href="/#contact" class="px-3 py-2 rounded-md text-sm font-medium transition-colors text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Contact</a>
-                </div>
-                <div class="flex items-center space-x-3">
-                    <button id="theme-toggle" type="button" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle dark mode">
-                        <i class="fas fa-moon text-gray-600 dark:text-gray-300" aria-hidden="true"></i>
+<body class="site-body">
+    <a href="#content-start" class="skip-link">Skip to content</a>
+    <header id="header" class="site-header fixed top-0 w-full z-50 border-b border-gray-200 bg-white/95 backdrop-blur-sm dark:border-gray-800 dark:bg-gray-950/95">
+        <nav class="page-shell" aria-label="Main">
+            <div class="flex h-14 items-center justify-between gap-6">
+                <a href="/" class="text-base font-semibold tracking-tight text-gray-950 dark:text-white">Kyungtae Han</a>
+                <div class="flex items-center gap-1 sm:gap-2">
+                    <ul class="mr-2 hidden items-center gap-7 md:flex">
+                        <li><a href="/#research" class="nav-link" aria-current="page">Research</a></li>
+                        <li><a href="/publications.html" class="nav-link">Publications</a></li>
+                        <li><a href="/#news" class="nav-link">Updates</a></li>
+                        <li><a href="/#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <button id="theme-toggle" type="button" class="icon-button" aria-label="Switch to dark mode" aria-pressed="false">
+                        <span class="dark:hidden"><svg class="h-[1.1rem] w-[1.1rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg></span>
+                        <span class="hidden dark:inline"><svg class="h-[1.1rem] w-[1.1rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></span>
                     </button>
-                    <button id="mobile-menu-btn" type="button" class="block md:hidden p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-                        <i class="fas fa-bars text-gray-600 dark:text-gray-300" aria-hidden="true"></i>
+                    <button id="mobile-menu-btn" type="button" class="icon-button md:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                     </button>
                 </div>
             </div>
-            <div id="mobile-menu" class="hidden md:hidden">
-                <div class="px-2 pt-2 pb-3 space-y-1 bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
-                    <a href="/#research" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Research</a>
-                    <a href="/publications.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Publications</a>
-                    <a href="/#teaching" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Teaching</a>
-                    <a href="/#service" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Service</a>
-                    <a href="/#news" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">News</a>
-                    <a href="/#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">Contact</a>
-                </div>
+            <div id="mobile-menu" class="hidden md:hidden border-t border-gray-200 pb-3 pt-2 dark:border-gray-800">
+                <ul>
+                    <li><a href="/#research" class="block py-2.5 text-base text-gray-800 dark:text-gray-200" aria-current="page">Research</a></li>
+                    <li><a href="/publications.html" class="block py-2.5 text-base text-gray-800 dark:text-gray-200">Publications</a></li>
+                    <li><a href="/#news" class="block py-2.5 text-base text-gray-800 dark:text-gray-200">Updates</a></li>
+                    <li><a href="/#contact" class="block py-2.5 text-base text-gray-800 dark:text-gray-200">Contact</a></li>
+                </ul>
             </div>
         </nav>
     </header>
+    <span id="content-start" tabindex="-1" class="content-start"></span>
 
-    <main class="pt-16">
-        <section class="pt-14 pb-10 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <nav aria-label="Breadcrumb" class="text-sm text-gray-500 dark:text-gray-400 mb-4">
-                    <a href="/#research" class="hover:text-blue-600 dark:hover:text-blue-400">Research</a>
-                    <span aria-hidden="true"> / </span>
-                    <span>Continuing thread</span>
-                </nav>
-                <h1 class="text-3xl md:text-4xl font-semibold text-gray-900 dark:text-white mb-4 text-balance">Energy- and Resource-Efficient Computing</h1>
-                <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">A question that runs through this work is how to get acceptable accuracy, latency, and safety out of limited energy and compute budgets. It began with fixed-point and wordlength optimization for low-power signal processing, continued with display-subsystem power reduction and system-level power modeling, and now concerns the energy and latency of AI models on edge and in-vehicle hardware. In the connected-vehicle work between these periods, the same question appears as computation and bandwidth sharing between vehicles and edge servers (see Vehicular Edge Computing &amp; Networking).</p>
-            </div>
-        </section>
-
-        <section class="py-10 bg-white dark:bg-gray-900" aria-labelledby="themes">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="themes" class="text-xl font-semibold text-gray-900 dark:text-white mb-6">Themes over time</h2>
-                <ol class="space-y-6">
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-<p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">2000–2009</p>                        <h3 class="font-semibold text-gray-900 dark:text-white">Fixed-point and wordlength optimization</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">Wordlength optimization and automatic floating-point to fixed-point transformation for low-power signal processing hardware and software, including sensitivity-guided wordlength search and data wordlength reduction for signal processing software, summarized in a 2009 book.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Han2006JASP" class="hover:text-blue-600 dark:hover:text-blue-400" title="Optimum Wordlength Search Using Sensitivity Information">Han and Evans, EURASIP JASP 2006</a> · <a href="https://ieeexplore.ieee.org/document/4176517" class="hover:text-blue-600 dark:hover:text-blue-400" title="Automatic floating-point to fixed-point transformations" target="_blank" rel="noopener">Han et al., Asilomar 2006</a> · <a href="https://ieeexplore.ieee.org/document/1363074" class="hover:text-blue-600 dark:hover:text-blue-400" title="Data wordlength reduction for low-power signal processing software" target="_blank" rel="noopener">Han et al., IEEE SiPS 2004</a> · <a href="https://ieeexplore.ieee.org/document/922229" class="hover:text-blue-600 dark:hover:text-blue-400" title="Numerical word-length optimization for CDMA demodulator" target="_blank" rel="noopener">Han et al., IEEE ISCAS 2001</a> · <span title="Transforming Floating-Point Algorithms to Fixed-Point Implementations">Han and Evans, Book 2009</span></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-<p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">2009–2013</p>                        <h3 class="font-semibold text-gray-900 dark:text-white">Low-power display subsystems</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">Energy reduction for display subsystems, including the use of checksums to cut display power for low-motion content and a hybrid DRAM and phase-change-memory frame buffer that exploits the read-dominant behavior of display content.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Han2013ISLPED" class="hover:text-blue-600 dark:hover:text-blue-400" title="A hybrid display frame buffer architecture for energy efficient display subsystems">Han et al., ISLPED 2013</a> · <a href="https://ieeexplore.ieee.org/document/5413176" class="hover:text-blue-600 dark:hover:text-blue-400" title="Using checksum to reduce power consumption of display systems for low-motion content" target="_blank" rel="noopener">Han et al., IEEE ICCD 2009</a></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-<p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">2015</p>                        <h3 class="font-semibold text-gray-900 dark:text-white">System-level power modeling</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">Learning-based power models of black-box hardware IPs, and a polyhedral-model SystemC generation flow for fast low-power design-space exploration (IEEE/ACM ICCAD 2015 Best Paper Award).</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Zuo2015ICCAD" class="hover:text-blue-600 dark:hover:text-blue-400" title="A polyhedral-based SystemC modeling and generation framework for effective low-power design space exploration">Zuo et al., IEEE/ACM ICCAD 2015</a> · <a href="https://ieeexplore.ieee.org/document/7372659" class="hover:text-blue-600 dark:hover:text-blue-400" title="Learning-based power modeling of system-level black-box IPs" target="_blank" rel="noopener">Lee et al., IEEE/ACM ICCAD 2015</a></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-<p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">2023–2026</p>                        <h3 class="font-semibold text-gray-900 dark:text-white">Energy and latency of on-device AI</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">A runtime latency profiler for on-device language models; the effect of prompt variations on on-device LLM energy; a predictive energy model for mobile AI; measuring, predicting, and scoring the energy of deep learning across edge devices; and an automated platform that uses energy predictors to guide neural architecture search toward energy-efficient models for edge devices.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Wang2025SEC" class="hover:text-blue-600 dark:hover:text-blue-400" title="lm-Meter: Unveiling Runtime Inference Latency for On-Device Language Models">lm-Meter, ACM/IEEE SEC 2025</a> · <a href="#Hu2026EMNLP" class="hover:text-blue-600 dark:hover:text-blue-400" title="How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?">Hu et al., EMNLP 2026</a> · <a href="https://ieeexplore.ieee.org/document/10279417" class="hover:text-blue-600 dark:hover:text-blue-400" title="EPAM: A Predictive Energy Model for Mobile AI" target="_blank" rel="noopener">EPAM, IEEE ICC 2023</a> · <a href="https://ieeexplore.ieee.org/document/10419248" class="hover:text-blue-600 dark:hover:text-blue-400" title="Unveiling energy efficiency in deep learning: Measurement, prediction, and scoring across edge devices" target="_blank" rel="noopener">Tu et al., ACM/IEEE SEC 2023</a> · <a href="https://dl.acm.org/doi/10.1145/3708468.3711890" class="hover:text-blue-600 dark:hover:text-blue-400" title="GreenAuto: An Automated Platform for Sustainable AI Model Design on Edge Devices" target="_blank" rel="noopener">GreenAuto, ACM HotMobile 2025</a></p>
-                    </li>
-                    <li class="pl-4 border-l-2 border-blue-600 dark:border-blue-400">
-<p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">2026</p>                        <h3 class="font-semibold text-gray-900 dark:text-white">Deciding when to run costly reasoning</h3>
-                        <p class="mt-1 text-gray-700 dark:text-gray-300">Tonic meta-control keeps a persistent vigilance state that decides when deliberative reasoning modules run in a driving system, reducing compute relative to phasic-only triggering in a synthetic testbench and the highway-env simulator.</p>
-                        <p class="mt-1 text-sm text-gray-500 dark:text-gray-400"><a href="#Han2026ITSC" class="hover:text-blue-600 dark:hover:text-blue-400" title="Tonic Meta-Control for Adaptive Safety-Compute Allocation via Persistent Vigilance Dynamics">Han et al., IEEE ITSC 2026</a></p>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-
-        <section class="py-12 bg-gray-50 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700" aria-labelledby="publications">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="publications" class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Representative publications</h2>
-                <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">A curated selection. Citations above link to each paper; see the <a href="/publications.html" class="text-blue-600 dark:text-blue-400 hover:underline">full publication list</a> for all work.</p>
-                <div class="space-y-4">
-                    <div id="Han2006JASP" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">EURASIP JASP</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2006</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Optimum Wordlength Search Using Sensitivity Information</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1"><strong>K. Han</strong> and B. Evans</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">EURASIP Journal on Advances in Signal Processing, vol. 2006, no. 1, pp. 1–14</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://asp-eurasipjournals.springeropen.com/articles/10.1155/ASP/2006/92849" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://dl.acm.org/doi/pdf/10.1155/ASP/2006/92849" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Han2013ISLPED" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">ISLPED</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2013</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">A hybrid display frame buffer architecture for energy efficient display subsystems</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1"><strong>K. Han</strong>, A. Min, N. Jeganathan, and P. Diefenbaugh</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">International Symposium on Low Power Electronics and Design (ISLPED), Beijing, China</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/6629321" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://signal.ece.utexas.edu/~khan/paper/2013ISLPED/han.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Zuo2015ICCAD" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE/ACM ICCAD</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2015</span><span class="text-xs px-2 py-0.5 rounded bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300">Best Paper Award</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">A polyhedral-based SystemC modeling and generation framework for effective low-power design space exploration</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">W. Zuo, W. Kemmerer, J. Lim, L. Pouchet, A. Ayupov, T. Kim, <strong>K. Han</strong>, and D. Chen</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">IEEE/ACM International Conference on Computer-Aided Design (ICCAD), Austin, TX, USA</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://ieeexplore.ieee.org/document/7372592" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a>    </div>
-</article></div>
-                    <div id="Wang2025SEC" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">ACM/IEEE SEC</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2025</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">lm-Meter: Unveiling Runtime Inference Latency for On-Device Language Models</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">H. Wang, X. Tu, H. Ke, H. Chai, D. Chen, and <strong>K. Han</strong></p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">10th Symposium on Edge Computing (SEC 2025)</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://dl.acm.org/doi/10.1145/3769102.3770614" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://arxiv.org/pdf/2510.06126.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Hu2026EMNLP" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">EMNLP</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2026</span><span class="text-xs px-2 py-0.5 rounded bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300">Accepted</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1">W. Hu, X. Tu, D. Chen, Y. Chen, <strong>K. Han</strong>, and H. Wang</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), Budapest, Hungary</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="https://arxiv.org/abs/2609.01798" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">View paper &rarr;</a><a href="https://arxiv.org/pdf/2609.01798.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
-                    <div id="Han2026ITSC" class="scroll-mt-24"><article class="pub-card bg-white dark:bg-gray-900 rounded-lg p-5 md:p-6 border border-gray-200 dark:border-gray-700">
-    <div class="flex flex-wrap items-center gap-2 mb-2">
-        <span class="text-xs font-semibold tracking-wide px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">IEEE ITSC</span>
-<span class="text-xs text-gray-500 dark:text-gray-400">2026</span><span class="text-xs px-2 py-0.5 rounded bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300">Presented</span>    </div>
-    <h3 class="text-gray-900 dark:text-white font-medium mb-1 leading-snug text-base">Tonic Meta-Control for Adaptive Safety-Compute Allocation via Persistent Vigilance Dynamics</h3>
-    <p class="text-sm text-gray-600 dark:text-gray-400 mb-1"><strong>K. Han</strong>, Y. Chen, N. Ammar, and O. Altintas</p>
-<p class="text-sm text-gray-500 dark:text-gray-400 italic mb-2">2026 IEEE 29th International Conference on Intelligent Transportation Systems (ITSC)</p>    <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-<a href="/projects/tonic-metacontrol/" class="text-sm text-blue-600 dark:text-blue-400 hover:underline">Project page &rarr;</a><a href="/publications/26_ITSC/Han2026ITSC.pdf" class="text-sm text-blue-600 dark:text-blue-400 hover:underline" target="_blank" rel="noopener">PDF &rarr;</a>    </div>
-</article></div>
+    <main id="main-content" tabindex="-1" class="site-main">
+        <article>
+            <header class="page-shell pt-14 pb-12 md:pt-20 md:pb-14" aria-labelledby="area-heading">
+                <p class="eyebrow"><a href="/#research" class="hover:underline underline-offset-[3px]">Earlier research</a></p>
+                <h1 id="area-heading" class="page-title mt-3 measure-wide">Energy- and Resource-Efficient Computing</h1>
+                <div class="measure mt-7 stack-paragraphs">
+                    <p class="lead">Before connected vehicles, my research was about doing more with less computation and energy. At The University of Texas at Austin, I worked on fixed-point arithmetic for signal processing; at Intel Labs, on display-subsystem energy, platform measurement, and, with university collaborators, system-level design tools.</p>
+                    <p class="body-copy">Recent work on the energy and latency of on-device AI continues this thread and is described under Efficient Computing and Edge AI.</p>
                 </div>
-                <p class="mt-8">
-                    <a href="/publications.html" class="inline-flex items-center gap-2 px-5 py-2.5 border border-blue-600 dark:border-blue-400 text-blue-600 dark:text-blue-400 rounded-lg text-sm font-medium hover:bg-blue-600 hover:text-white dark:hover:bg-blue-500 dark:hover:text-white transition-colors">Full publication list <span aria-hidden="true">&rarr;</span></a>
-                </p>
-            </div>
-        </section>
+            </header>
 
-        <section class="py-10 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800" aria-labelledby="other-areas">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 id="other-areas" class="text-sm font-semibold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-4">Other research areas</h2>
-                <ul class="flex flex-wrap gap-x-6 gap-y-2">
-                    <li><a href="/research/generative-ai/" class="text-blue-600 dark:text-blue-400 hover:underline">Multimodal Scene Understanding &amp; Language-Guided Driving</a></li>
-                    <li><a href="/research/connected-autonomous-vehicles/" class="text-blue-600 dark:text-blue-400 hover:underline">Cooperative Driving Automation &amp; V2X</a></li>
-                    <li><a href="/research/edge-computing/" class="text-blue-600 dark:text-blue-400 hover:underline">Vehicular Edge Computing &amp; Networking</a></li>
-                    <li><a href="/research/digital-twin/" class="text-blue-600 dark:text-blue-400 hover:underline">Mobility &amp; Driver Digital Twins</a></li>
+            <section class="section-rule" aria-labelledby="themes">
+                <div class="page-shell py-12 md:py-16">
+                    <h2 id="themes" class="section-title scroll-mt-20">Research Highlights</h2>
+                    <ol class="measure-wide mt-8">
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+<p class="eyebrow mb-1.5">2001–2009</p>                            <h3 class="item-title measure">Fixed-point and wordlength optimization</h3>
+                            <p class="body-copy measure mt-2">Sensitivity-guided wordlength search trades numerical output error against implementation complexity. Related work reduces data wordlength in DSP software and automates floating-point to fixed-point transformation. A later book collects this signal-processing work.</p>
+<p class="meta-faint measure mt-2"><a href="#Han2006JASP" class="link-quiet" title="Optimum Wordlength Search Using Sensitivity Information">Han and Evans, EURASIP JASP 2006</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/4176517" class="link-quiet" title="Automatic floating-point to fixed-point transformations" target="_blank" rel="noopener">Han et al., Asilomar 2006</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/1363074" class="link-quiet" title="Data wordlength reduction for low-power signal processing software" target="_blank" rel="noopener">Han et al., IEEE SiPS 2004</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/922229" class="link-quiet" title="Numerical word-length optimization for CDMA demodulator" target="_blank" rel="noopener">Han et al., IEEE ISCAS 2001</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><span title="Transforming Floating-Point Algorithms to Fixed-Point Implementations">Han and Evans, Book 2009</span></p>                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+<p class="eyebrow mb-1.5">2008</p>                            <h3 class="item-title measure">Identifying interconnect interference</h3>
+                            <p class="body-copy measure mt-2">A bicoherence-based measurement study identifies high-speed digital interconnects in platform radio-frequency emissions.</p>
+<p class="meta-faint measure mt-2"><a href="#Han2008ICCDCS" class="link-quiet" title="Identification of high speed jittered digital interconnects using bicoherence spectra">Han et al., ICCDCS 2008</a></p>                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+<p class="eyebrow mb-1.5">2009–2015</p>                            <h3 class="item-title measure">Low-power display subsystems</h3>
+                            <p class="body-copy measure mt-2">Checksum-based image-change detection reduces display traffic for low-motion content and was demonstrated with an FPGA prototype. A separate hybrid DRAM and phase-change-memory frame buffer exploits read-dominant content, evaluated with display-content and energy models; related work studies adaptive touch sampling.</p>
+<p class="meta-faint measure mt-2"><a href="#Han2009ICCD" class="link-quiet" title="Using checksum to reduce power consumption of display systems for low-motion content">Han et al., IEEE ICCD 2009</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="#Han2013ISLPED" class="link-quiet" title="A hybrid display frame buffer architecture for energy efficient display subsystems">Han et al., ISLPED 2013</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/7116841" class="link-quiet" title="Adaptive touch sampling for energy-efficient mobile platforms" target="_blank" rel="noopener">Min et al., IEEE SysCon 2015</a></p>                            <div class="mt-8"><figure class="site-figure research-visual" data-visual-id="islped-hybrid-frame-buffer" data-visual-type="published-figure" style="max-width: 680px">
+    <div class="site-figure__frame">
+        <a href="/images/research/islped-hybrid-frame-buffer.png" class="site-figure__zoom" data-figure-zoom aria-label="Enlarge figure: Hybrid display frame buffer architecture combining DRAM and phase-change memory for energy-efficient display subsystems.">
+            <img src="/images/research/islped-hybrid-frame-buffer.png" alt="Hybrid display frame buffer architecture combining DRAM and phase-change memory for energy-efficient display subsystems." width="2000" height="889" loading="lazy" decoding="async" class="site-figure__image">
+        </a>
+    </div>
+    <figcaption>
+        <p class="text-gray-700 dark:text-gray-300">A hybrid frame buffer keeps static screen content in phase-change memory and fast-changing content, such as video, in DRAM.</p>
+<p class="site-figure__credit">From K. Han et al., ISLPED 2013 · © 2013 IEEE</p>        <div class="site-figure__credit flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <a href="/images/research/islped-hybrid-frame-buffer.png" class="link-quiet" data-figure-zoom>Enlarge<span class="sr-only"> figure</span></a>
+            <details class="site-figure__details [&[open]]:basis-full">
+                <summary>Source details</summary>
+                <p class="mt-1">Figure 2 from K. Han, A. Min, N. Jeganathan, and P. Diefenbaugh, A Hybrid Display Frame Buffer Architecture for Energy Efficient Display Subsystems, ISLPED 2013. © 2013 IEEE. Rendered from the vector figure in the author manuscript; labels unchanged. Reused for the author&#39;s personal academic use; no IEEE endorsement.                    <a href="https://signal.ece.utexas.edu/~khan/paper/2013ISLPED/han.pdf" class="link-academic" target="_blank" rel="noopener">Source<span class="sr-only"> for this figure</span></a><span class="link-sep" aria-hidden="true"></span><a href="https://ecopyright.ieee.org/ECTT/popups/ieee_retainedrights.jsp" class="link-academic" target="_blank" rel="noopener">IEEE author-retained rights (not an open license)</a></p>
+            </details>
+        </div>
+    </figcaption>
+</figure>
+</div>
+                        </li>
+                        <li class="border-t border-gray-200 py-7 first:border-t-0 first:pt-2 dark:border-gray-800">
+<p class="eyebrow mb-1.5">2015–2016</p>                            <h3 class="item-title measure">Collaborative power and quality modeling</h3>
+                            <p class="body-copy measure mt-2">Collaborative CAD work develops learning-based models of black-box hardware power, a polyhedral-based SystemC flow for low-power design-space exploration, and statistical models of approximate-hardware quality.</p>
+<p class="meta-faint measure mt-2"><a href="#Lee2015ICCAD" class="link-quiet" title="Learning-based power modeling of system-level black-box IPs">Lee et al., IEEE/ACM ICCAD 2015</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="#Zuo2015ICCAD" class="link-quiet" title="A polyhedral-based SystemC modeling and generation framework for effective low-power design space exploration">Zuo et al., IEEE/ACM ICCAD 2015</a><span class="link-sep" aria-hidden="true"></span><span class="sr-only">; </span><a href="https://ieeexplore.ieee.org/document/7479194" class="link-quiet" title="Statistical quality modeling of approximate hardware" target="_blank" rel="noopener">Lee et al., ISQED 2016</a></p>                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="section-rule" aria-labelledby="publications">
+                <div class="page-shell py-12 md:py-16">
+                    <h2 id="publications" class="section-title scroll-mt-20">Representative Publications</h2>
+                    <ol class="pub-list measure-wide mt-8">
+                        <li class="pub-item" id="Han2006JASP">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">EURASIP JASP</p>
+<p class="text-gray-500 dark:text-gray-400">2006</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">EURASIP JASP</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2006</p>
+            <p class="pub-entry__title"><a href="https://asp-eurasipjournals.springeropen.com/articles/10.1155/ASP/2006/92849" class="title-link" target="_blank" rel="noopener">Optimum Wordlength Search Using Sensitivity Information</a></p>
+            <p class="pub-entry__authors"><strong>K. Han</strong> and B. Evans</p>
+<p class="pub-entry__venue-full">EURASIP Journal on Advances in Signal Processing, vol. 2006, no. 1, pp. 1–14</p>            <p class="pub-entry__links"><a href="https://asp-eurasipjournals.springeropen.com/articles/10.1155/ASP/2006/92849" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://dl.acm.org/doi/pdf/10.1155/ASP/2006/92849" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Han2013ISLPED">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">ISLPED</p>
+<p class="text-gray-500 dark:text-gray-400">2013</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">ISLPED</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2013</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/6629321" class="title-link" target="_blank" rel="noopener">A hybrid display frame buffer architecture for energy efficient display subsystems</a></p>
+            <p class="pub-entry__authors"><strong>K. Han</strong>, A. Min, N. Jeganathan, and P. Diefenbaugh</p>
+<p class="pub-entry__venue-full">International Symposium on Low Power Electronics and Design (ISLPED), Beijing, China</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/6629321" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://signal.ece.utexas.edu/~khan/paper/2013ISLPED/han.pdf" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Han2009ICCD">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE ICCD</p>
+<p class="text-gray-500 dark:text-gray-400">2009</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE ICCD</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2009</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/5413176" class="title-link" target="_blank" rel="noopener">Using checksum to reduce power consumption of display systems for low-motion content</a></p>
+            <p class="pub-entry__authors"><strong>K. Han</strong>, Z. Fang, P. Diefenbaugh, R. Forand, R. Iyer, and D. Newell</p>
+<p class="pub-entry__venue-full">IEEE International Conference on Computer Design (ICCD), Lake Tahoe, CA, USA</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/5413176" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="/publications/09_ICCD/han19iccd.pdf" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Han2008ICCDCS">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">ICCDCS</p>
+<p class="text-gray-500 dark:text-gray-400">2008</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">ICCDCS</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2008</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/4542625" class="title-link" target="_blank" rel="noopener">Identification of high speed jittered digital interconnects using bicoherence spectra</a></p>
+            <p class="pub-entry__authors"><strong>K. Han</strong>, K. Tinsley, and J. Aguilar-Torrentera</p>
+<p class="pub-entry__venue-full">International Caribbean Conference on Devices, Circuits and Systems (ICCDCS), Cancun</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/4542625" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://signal.ece.utexas.edu/~khan/paper/2008ICCDCS/han.pdf" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Lee2015ICCAD">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE/ACM ICCAD</p>
+<p class="text-gray-500 dark:text-gray-400">2015</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE/ACM ICCAD</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2015</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/7372659" class="title-link" target="_blank" rel="noopener">Learning-based power modeling of system-level black-box IPs</a></p>
+            <p class="pub-entry__authors">D. Lee, T. Kim, <strong>K. Han</strong>, Y. Hoskote, L. John, and A. Gerstlauer</p>
+<p class="pub-entry__venue-full">IEEE/ACM International Conference on Computer-Aided Design (ICCAD), Austin, TX, USA</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/7372659" class="link-academic" target="_blank" rel="noopener">View paper</a><span class="link-sep" aria-hidden="true"></span><a href="https://slam.ece.utexas.edu/pubs/iccad15.pm.pdf" class="link-academic" target="_blank" rel="noopener">PDF</a></p>
+        </div>
+    </article>
+</li>
+                        <li class="pub-item" id="Zuo2015ICCAD">
+    <article class="pub-entry">
+        <div class="pub-entry__venue">
+            <p class="font-medium text-gray-800 dark:text-gray-200">IEEE/ACM ICCAD</p>
+<p class="text-gray-500 dark:text-gray-400">2015</p><p class="mt-0.5 text-gray-500 dark:text-gray-400">Best Paper Award</p>        </div>
+        <div class="min-w-0">
+            <p class="pub-entry__inline-venue"><span class="font-medium text-gray-800 dark:text-gray-200">IEEE/ACM ICCAD</span><span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>2015<span class="link-sep" aria-hidden="true"></span><span class="sr-only">, </span>Best Paper Award</p>
+            <p class="pub-entry__title"><a href="https://ieeexplore.ieee.org/document/7372592" class="title-link" target="_blank" rel="noopener">A polyhedral-based SystemC modeling and generation framework for effective low-power design space exploration</a></p>
+            <p class="pub-entry__authors">W. Zuo, W. Kemmerer, J. Lim, L. Pouchet, A. Ayupov, T. Kim, <strong>K. Han</strong>, and D. Chen</p>
+<p class="pub-entry__venue-full">IEEE/ACM International Conference on Computer-Aided Design (ICCAD), Austin, TX, USA</p>            <p class="pub-entry__links"><a href="https://ieeexplore.ieee.org/document/7372592" class="link-academic" target="_blank" rel="noopener">View paper</a></p>
+        </div>
+    </article>
+</li>
+                    </ol>
+                    <p class="mt-8 text-sm"><a href="/publications.html" class="link-academic">Complete publication list</a></p>
+                </div>
+            </section>
+        </article>
+
+        <nav class="section-rule" aria-labelledby="other-areas">
+            <div class="page-shell py-10">
+                <h2 id="other-areas" class="minor-title">Other Research Areas</h2>
+                <ul class="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-[0.9375rem]">
+                    <li><a href="/research/generative-ai/" class="link-academic">Generative and Agentic AI</a></li>
+                    <li><a href="/research/digital-twin/" class="link-academic">Mobility Digital Twins and Cooperative Systems</a></li>
+                    <li><a href="/research/connected-autonomous-vehicles/" class="link-academic">Human-Centered AI</a></li>
+                    <li><a href="/research/edge-computing/" class="link-academic">Efficient Computing and Edge AI</a></li>
                 </ul>
             </div>
-        </section>
+        </nav>
     </main>
 
-    <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 py-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
-                <p>&copy; 2026 Kyungtae (KT) Han</p>
-                <div class="flex flex-wrap items-center gap-5">
-                    <a href="mailto:kt.han@toyota.com" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Email</a>
-                    <a href="https://scholar.google.com/citations?hl=en&amp;user=MejLLHgAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Google Scholar</a>
-                    <a href="https://www.linkedin.com/in/kthan" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">LinkedIn</a>
-                </div>
-            </div>
+    <footer class="border-t border-gray-200 py-8 dark:border-gray-800">
+        <div class="page-shell flex flex-col gap-2 text-sm text-gray-600 dark:text-gray-400 sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; 2026 Kyungtae (KT) Han</p>
+            <p><a href="/" class="link-quiet">Home</a><span class="link-sep" aria-hidden="true"></span><a href="/publications.html" class="link-quiet">Publications</a></p>
         </div>
     </footer>
-    <script src="/js/site.js?v=1794442067"></script>
+    <script src="/js/site.js?v=1796230171"></script>
 </body>
 </html>
