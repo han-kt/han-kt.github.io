@@ -1,5 +1,5 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-02 08:49:30
+// Generated on 2026-12-02 13:36:07
 // Total publications: 170
 // Breakdown: 78 conferences, 8 presentations, 21 journals, 60 patents, 3 books
 
@@ -65,7 +65,7 @@ const publications = [
     },
     {
         yaml_id: "Han2026GAI",
-        title: "Generative AI for Connected and Autonomous Vehicles — Foundations, Techniques, and Deployment",
+        title: "Generative AI for Connected and Autonomous Vehicles",
         authors: "K. Han",
         venue: "Wiley-IEEE Press",
         year: 2026,
