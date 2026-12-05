@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="2nd International Workshop on AI-native Connected Mobility (ACM'27), co-located with IEEE Consumer Communications and Networking Conference (CCNC) 2027 Workshop Program. January 12, 2027, Las Vegas, USA.">
+    <title>Program - 2nd International Workshop on AI-native Connected Mobility (ACM'27)</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='9' fill='%23172554'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Inter,Helvetica,Arial,sans-serif' font-size='27' font-weight='600' letter-spacing='-0.5' fill='%23ffffff'%3EKH%3C/text%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+    (function () {
+        if (['localhost', '127.0.0.1', '[::1]', '::1'].indexOf(location.hostname) !== -1) return;
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-GEG5GDGV8P';
+        document.head.appendChild(script);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        if (navigator.doNotTrack == "1" || window.doNotTrack == "1" || navigator.msDoNotTrack == "1") {
+            window['ga-disable-G-GEG5GDGV8P'] = true;
+            gtag('consent', 'update', { 'analytics_storage': 'denied' });
+        }
+        gtag('config', 'G-GEG5GDGV8P', {"anonymize_ip": true});
+    })();
+    </script>
+
+    
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .dark { color-scheme: dark; }
+        
+        * {
+            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+        
+        /* CCNC-style theme - dark header, light content */
+        .ccnc-header {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+        
+        .ccnc-content {
+            background-color: #ffffff;
+            color: #333333;
+        }
+        
+        .ccnc-card {
+            background-color: #ffffff;
+            border: 1px solid #e5e5e5;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .program-timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+        
+        .program-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0.5rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #d4851a, #6c757d);
+        }
+        
+        .program-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+        }
+        
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .program-item::before {
+            content: '';
+            position: absolute;
+            left: -1.75rem;
+            top: 0.5rem;
+            width: 1rem;
+            height: 1rem;
+            border-radius: 50%;
+            background-color: #d4851a;
+            border: 3px solid #ffffff;
+            box-shadow: 0 0 0 2px #d4851a;
+        }
+        
+        .program-item.break::before {
+            background-color: #6c757d;
+            box-shadow: 0 0 0 2px #6c757d;
+        }
+        
+        .program-item.keynote::before {
+            background-color: #003366;
+            box-shadow: 0 0 0 2px #003366;
+        }
+        
+        .program-item.opening::before,
+        .program-item.closing::before {
+            background-color: #28a745;
+            box-shadow: 0 0 0 2px #28a745;
+        }
+
+        .program-item.discussion::before,
+        .program-item.interactive::before {
+            background-color: #5c4d7a;
+            box-shadow: 0 0 0 2px #5c4d7a;
+        }
+
+        .session-label {
+            margin: 2.25rem 0 0.85rem;
+        }
+
+        .session-label-major .session-name {
+            font-size: 1.35rem;
+        }
+    </style>
+</head>
+<body class="ccnc-content transition-colors duration-200">
+    <!-- Workshop Header -->
+    <header id="header" class="ccnc-header backdrop-blur-sm border-b border-gray-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="text-center">
+                <div class="text-2xl font-bold text-white">ACM'27</div>
+                <p class="text-gray-300 mt-1">January 12, 2027 • Las Vegas, USA</p>
+                <div class="mt-3 flex flex-wrap justify-center gap-4 items-center">
+                    <a href="index.html" class="text-orange-400 hover:text-orange-300 underline text-sm">Workshop Home</a>
+                    <span class="text-white text-sm font-medium">Program</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Program Header -->
+        <section class="text-white py-12 relative overflow-hidden" style="background-color: #003366;">
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Workshop Program</h1>
+                    <p class="text-lg md:text-xl mb-6 opacity-90">2nd International Workshop on AI-native Connected Mobility (ACM'27)</p>
+                    
+                    <p class="mb-6 text-base md:text-lg opacity-90">The program is subject to change.</p>
+                    
+                    
+                    <div class="space-y-2 text-lg md:text-xl opacity-90">
+                        
+                        <p><strong>DATE:</strong> Tuesday, January 12, 2027</p>
+                        
+                        
+                        <p><strong>TIME:</strong> 9:00 AM – 12:30 PM (Pacific Standard Time)</p>
+                        
+                        
+                        <p><strong>LOCATION:</strong> Las Vegas, Nevada, USA</p>
+                        
+                        
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Schedule -->
+        <section class="py-16">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="ccnc-card rounded-lg p-5 sm:p-8">
+                    <h2 class="text-3xl font-bold mb-8 text-gray-900 text-center">Schedule</h2>
+                    
+                    <div class="program-timeline">
+                        
+                        
+                        <div class="session-label ">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Opening Remarks</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">9:00–9:05 AM</p>
+                            
+                            
+                        </div>
+                        
+                        <div class="program-item opening">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-gray-50 border-green-500">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">9:00–9:05 AM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-green-100 text-green-800">
+                                            
+                                                Opening
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    
+                                    
+                                    
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="session-label session-label-major">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Keynote Session</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">9:05–10:00 AM</p>
+                            
+                            
+                        </div>
+                        
+                        <div class="program-item keynote">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-blue-50 border-blue-600">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">9:05–10:00 AM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-blue-100 text-blue-800">
+                                            
+                                                Keynote
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    <h3 class="text-2xl font-bold text-gray-900 mb-3">From Connected Vehicles to Cognitive Infrastructure</h3>
+                                    
+                                    
+                                    <p class="text-lg text-gray-900">
+                                        <span class="font-semibold">Onur Altintas</span><span class="text-gray-600">, Toyota Motor North America, USA</span>
+                                    </p>
+                                    
+                                    
+                                    <p class="mt-2 text-sm text-gray-700">45-minute presentation and 10-minute Q&A.</p>
+                                    
+                                    
+                                    <p class="mt-2 text-sm text-gray-600">Abstract and biography are not yet available.</p>
+                                    
+                                    
+                                
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="session-label ">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Technical Session I</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">10:00–10:30 AM</p>
+                            
+                            
+                            <p class="mt-1 text-sm text-gray-600">Each paper has 15 minutes, including Q&A.</p>
+                            
+                        </div>
+                        
+                        <div class="program-item paper">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-gray-50 border-orange-500">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">10:00–10:15 AM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-orange-100 text-orange-800">
+                                            
+                                                Technical Paper
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Dual-perspective misbehavior detection in VANETs using kinematic and receiver-side relational evidence</h3>
+                                    
+                                    <div class="space-y-3">
+                                        
+                                        <div>
+                                            <p class="text-gray-900">Amitoj Birah and Ikjot Saini</p>
+                                            
+                                            <p class="text-sm text-gray-600 mt-0.5">School of Computer Science, University of Windsor, Windsor, Ontario, Canada</p>
+                                            
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    
+
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="program-item paper">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-gray-50 border-orange-500">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">10:15–10:30 AM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-orange-100 text-orange-800">
+                                            
+                                                Technical Paper
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">DRIVE: Deadline-aware Roadside Intersection View Exchange for Networked Cooperative Perception</h3>
+                                    
+                                    <div class="space-y-3">
+                                        
+                                        <div>
+                                            <p class="text-gray-900">Monika Prajapati, Sushmita Rai, and Mohammad S. Khan</p>
+                                            
+                                            <p class="text-sm text-gray-600 mt-0.5">Department of Computing, East Tennessee State University, Johnson City, TN, USA</p>
+                                            
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    
+
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="session-label ">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Coffee Break</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">10:30–11:00 AM</p>
+                            
+                            
+                        </div>
+                        
+                        <div class="program-item break">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-gray-50 border-gray-500">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">10:30–11:00 AM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-gray-200 text-gray-800">
+                                            
+                                                Coffee Break
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    
+                                    
+                                    
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="session-label ">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Technical Session II</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">11:00–11:15 AM</p>
+                            
+                            
+                            <p class="mt-1 text-sm text-gray-600">15 minutes, including Q&A.</p>
+                            
+                        </div>
+                        
+                        <div class="program-item paper">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-gray-50 border-orange-500">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">11:00–11:15 AM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-orange-100 text-orange-800">
+                                            
+                                                Technical Paper
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3">Same Hazard, Different Words: Evidence Before Action in AI-Native Connected Mobility</h3>
+                                    
+                                    <div class="space-y-3">
+                                        
+                                        <div>
+                                            <p class="text-gray-900">Kyungtae Han, Yongkang Liu, Sergei Avedisov, Nejib Ammar, and Onur Altintas</p>
+                                            
+                                            <p class="text-sm text-gray-600 mt-0.5">Toyota Motor North America, InfoTech Labs, USA</p>
+                                            
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    
+                                    <p class="mt-3 text-sm font-medium text-gray-800">Presenting author: Kyungtae Han</p>
+                                    
+
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="session-label session-label-major">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Interactive Session</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">11:15 AM–12:20 PM</p>
+                            
+                            
+                        </div>
+                        
+                        <div class="program-item interactive">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-purple-50 border-purple-700">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">11:15 AM–12:20 PM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-purple-100 text-purple-800">
+                                            
+                                                Interactive Session
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Shaping the Future of AI-Native Connected Mobility</h3>
+                                    
+                                    
+                                    <p class="text-gray-700 leading-relaxed">This interactive session brings together researchers and practitioners to exchange ideas, identify emerging research challenges, discuss future directions, and explore collaboration opportunities in AI-native connected mobility. Unlike a traditional presentation session, it emphasizes active participation and open research discussions among workshop attendees.</p>
+                                    
+                                    
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="session-label ">
+                            <h3 class="session-name text-lg font-bold text-[#003366]">Awards & Closing Remarks</h3>
+                            
+                            <p class="mt-1 font-mono text-sm font-semibold text-gray-800">12:20–12:30 PM</p>
+                            
+                            
+                        </div>
+                        
+                        <div class="program-item closing">
+                            <div class="rounded-lg p-4 sm:p-6 border-l-4 shadow-sm bg-gray-50 border-green-500">
+                                <div class="flex flex-col sm:flex-row sm:gap-6">
+                                    <div class="sm:w-40 shrink-0 mb-3 sm:mb-0">
+                                        
+                                        <p class="font-mono text-base font-semibold text-gray-900">12:20–12:30 PM</p>
+                                        
+                                        <span class="inline-block mt-2 px-3 py-1 rounded-full text-sm font-semibold bg-green-100 text-green-800">
+                                            
+                                                Awards
+                                            
+                                        </span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                
+                                    
+                                    
+                                    
+                                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <p class="mt-10 text-sm text-gray-600 text-center">The program is subject to change.</p>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Keynote Details (if available) -->
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Kyungtae (KT) Han. All rights reserved.</p>
+            <p class="mt-2 text-sm text-gray-400">Workshop website maintained by <a href="https://han-kt.github.io/" class="text-gray-200 underline decoration-gray-500 underline-offset-2 hover:text-white">Kyungtae (KT) Han</a>.</p>
+            <div class="mt-4">
+                <a href="index.html" class="text-orange-400 hover:text-orange-300 underline">
+                    Back to Workshop Home
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
