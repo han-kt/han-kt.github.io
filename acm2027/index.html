@@ -3,25 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="2nd International Workshop on AI-native Connected Mobility (ACM'27), co-located with IEEE Consumer Communications and Networking Conference (CCNC) 2027 Workshop Program. January 12, 2027, Las Vegas, Nevada, USA.">
+    <meta name="description" content="2nd International Workshop on AI-native Connected Mobility (ACM'27), IEEE CCNC 2027. Tuesday, January 12, 2027, Las Vegas, Nevada, USA.">
     <title>2nd International Workshop on AI-native Connected Mobility (ACM'27)</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='9' fill='%23172554'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Inter,Helvetica,Arial,sans-serif' font-size='27' font-weight='600' letter-spacing='-0.5' fill='%23ffffff'%3EKH%3C/text%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        'inter': ['Inter', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <script>
     (function () {
         if (['localhost', '127.0.0.1', '[::1]', '::1'].indexOf(location.hostname) !== -1) return;
@@ -40,457 +27,379 @@
     })();
     </script>
 
-    
+
     <style>
         body { font-family: 'Inter', system-ui, sans-serif; }
-        .dark { color-scheme: dark; }
-        
-        * {
-            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-        }
-        
-        .nav-link {
-            @apply text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium transition-colors;
-        }
-        
-        .mobile-nav-link {
-            @apply text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 block px-3 py-2 rounded-md text-base font-medium transition-colors;
-        }
-        
-        .workshop-card {
-            @apply ccnc-card rounded-lg p-6 hover:shadow-md transition-shadow;
-        }
-        
-        .date-card {
-            @apply bg-blue-50 dark:bg-blue-900/20 rounded-lg p-4 border border-blue-200 dark:border-blue-700;
-        }
-        
-        .organizer-card {
-            @apply bg-gray-50 dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600;
-        }
-        
-        /* CCNC-style theme - dark header, light content */
-        .ccnc-header {
-            background-color: #1a1a1a;
-            color: #ffffff;
-        }
-        
-        .ccnc-content {
-            background-color: #ffffff;
-            color: #333333;
-        }
-        
-        .ccnc-card {
-            background-color: #ffffff;
-            border: 1px solid #e5e5e5;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-        }
-        
-        .ccnc-section {
-            background-color: #f8f9fa;
-        }
     </style>
 </head>
-<body class="ccnc-content transition-colors duration-200">
-    <!-- Workshop Header -->
-    <header id="header" class="ccnc-header backdrop-blur-sm border-b border-gray-600">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <div class="text-center">
-                <div class="text-2xl font-bold text-white">ACM'27</div>
-                <p class="text-gray-300 mt-1">January 12, 2027 • Las Vegas, Nevada, USA</p>
-                <div class="mt-3 flex flex-wrap justify-center gap-4 items-center">
-                    
-                    <a href="https://ccnc2027.ieee-ccnc.org/authors/call-workshop-papers" target="_blank" class="text-orange-400 hover:text-orange-300 underline text-sm">
-                        📋 View Workshop Call for Papers
-                    </a>
-                    
-                    
-                    <a href="program.html" class="text-orange-400 hover:text-orange-300 underline text-sm flex items-center">
-                        <i class="fas fa-calendar-alt mr-1"></i> Program
-                    </a>
-                    
-                </div>
-            </div>
+<body class="bg-white text-gray-800">
+    <nav class="border-b border-gray-600 text-white text-sm" style="background-color: #1a1a1a;" aria-label="Workshop">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <a href="#program" class="text-orange-400 hover:text-orange-300">Program</a>
+            <a href="#about" class="text-orange-400 hover:text-orange-300">About</a>
+            <a href="#organizers" class="text-orange-400 hover:text-orange-300">Organizers</a>
+            <a href="#call-for-papers" class="text-orange-400 hover:text-orange-300">Call for Papers</a>
         </div>
-    </header>
+    </nav>
 
-    <!-- Main Content -->
     <main>
-        <!-- Hero Section -->
-        <section class="text-white py-16 relative overflow-hidden" style="background-color: #003366;">
-            <div class="absolute inset-0 bg-black/20 z-0"></div>
-            <div class="absolute inset-0 z-0" style="background-color: #003366; opacity: 0.95;"></div>
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center">
-                    <h1 class="text-4xl md:text-6xl font-bold mb-6">2nd International Workshop on AI-native Connected Mobility (ACM'27)</h1>
-                    <p class="text-xl md:text-2xl mb-4 opacity-90">January 12, 2027 • Las Vegas, Nevada, USA</p>
-                    <p class="text-base md:text-lg mb-4 opacity-90">9:00 AM–12:30 PM (PST) • In-Person • Room Laughlin III</p>
-                    
-                    <p class="text-lg md:text-xl mb-4 opacity-80">
-                        IEEE Consumer Communications and Networking Conference (CCNC) 2027 Workshop Program
-                    </p>
-                    <p class="text-base mb-8 opacity-70">
-                        <a href="https://ccnc2027.ieee-ccnc.org/" class="underline hover:text-orange-200" target="_blank">
-                            🌐 Visit IEEE CCNC 2027 Conference Website
-                        </a>
-                    </p>
-                    
-                    <div class="flex flex-wrap justify-center gap-4 items-center">
-                        
-                        
-                        <a href="program.html" class="text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center shadow-md" style="background-color: #28a745;" onmouseover="this.style.backgroundColor='#218838'" onmouseout="this.style.backgroundColor='#28a745'">
-                            <i class="fas fa-calendar-alt mr-2"></i> View Program
-                        </a>
-                        
-                        <a href="#important-dates" class="text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center" style="background-color: #495057;" onmouseover="this.style.backgroundColor='#343a40'" onmouseout="this.style.backgroundColor='#495057'">
-                            Important Dates
-                        </a>
-                        <a href="#submission" class="text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center" style="background-color: #6c757d;" onmouseover="this.style.backgroundColor='#545b62'" onmouseout="this.style.backgroundColor='#6c757d'">
-                            Submission Guidelines
-                        </a>
-                    </div>
-                </div>
+        <header class="text-white text-center py-10 sm:py-14 px-4" style="background-color: #003366;">
+            <h1 class="max-w-4xl mx-auto text-3xl sm:text-4xl font-bold leading-tight">2nd International Workshop on AI-native Connected Mobility (ACM'27)</h1>
+            <p class="mt-3 text-lg">
+                <a href="https://ccnc2027.ieee-ccnc.org/" class="underline hover:text-orange-200" target="_blank" rel="noopener noreferrer">IEEE CCNC 2027</a>
+            </p>
+            <div class="mt-6 text-sm sm:text-base space-y-1 text-blue-100">
+                <p class="font-semibold text-white">Tuesday, January 12, 2027</p>
+                <p>9:00 AM–12:30 PM (PST)</p>
+                <p>In-Person · Room Laughlin III</p>
+                <p>Las Vegas, Nevada, USA</p>
+            </div>
+        </header>
+
+        
+        <section id="program" class="py-10 sm:py-14" aria-labelledby="program-heading">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 id="program-heading" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Workshop Program</h2>
+                
+<ol class="border-y border-gray-300 divide-y divide-gray-200">
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 ">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">9:00–9:05 AM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-[#003366]">Opening Remarks</h3>
+
+            
+
+            
+        </div>
+    </li>
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 ">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">9:05–10:00 AM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-[#003366]">Keynote Session</h3>
+
+            
+            <h4 class="mt-3 font-semibold text-gray-900 leading-snug">From Connected Vehicles to Cognitive Infrastructure</h4>
+            
+            <p class="mt-2 text-gray-800">Onur Altintas</p>
+            <p class="text-sm text-gray-600">Toyota Motor North America, USA</p>
+            
+            
+            
+
+            
+        </div>
+    </li>
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 ">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">10:00–10:30 AM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-[#003366]">Technical Session I</h3>
+
+            
+
+            
+            <article class="mt-3">
+                
+                <p class="mb-1 text-sm tabular-nums text-gray-600">10:00–10:15 AM</p>
+                
+                <h4 class="font-semibold text-gray-900 leading-snug">Dual-perspective misbehavior detection in VANETs using kinematic and receiver-side relational evidence</h4>
+                
+                <p class="mt-2 text-gray-800">Amitoj Birah and Ikjot Saini</p>
+                <p class="text-sm text-gray-600">University of Windsor, Canada</p>
+                
+            </article>
+            
+            <article class="mt-5 pt-5 border-t border-gray-200">
+                
+                <p class="mb-1 text-sm tabular-nums text-gray-600">10:15–10:30 AM</p>
+                
+                <h4 class="font-semibold text-gray-900 leading-snug">DRIVE: Deadline-aware Roadside Intersection View Exchange for Networked Cooperative Perception</h4>
+                
+                <p class="mt-2 text-gray-800">Monika Prajapati, Sushmita Rai, and Mohammad S. Khan</p>
+                <p class="text-sm text-gray-600">East Tennessee State University, USA</p>
+                
+            </article>
+            
+        </div>
+    </li>
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 bg-gray-50">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">10:30–11:00 AM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-gray-600">Coffee Break</h3>
+
+            
+
+            
+        </div>
+    </li>
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 ">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">11:00–11:15 AM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-[#003366]">Technical Session II</h3>
+
+            
+
+            
+            <article class="mt-3">
+                
+                <h4 class="font-semibold text-gray-900 leading-snug">Same Hazard, Different Words: Evidence Before Action in AI-Native Connected Mobility</h4>
+                
+                <p class="mt-2 text-gray-800">Kyungtae Han, Yongkang Liu, Sergei Avedisov, Nejib Ammar, and Onur Altintas</p>
+                <p class="text-sm text-gray-600">Toyota Motor North America, USA</p>
+                
+            </article>
+            
+        </div>
+    </li>
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 ">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">11:15 AM–12:20 PM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-[#003366]">Interactive Session</h3>
+
+            
+            <h4 class="mt-3 font-semibold text-gray-900 leading-snug">Shaping the Future of AI-Native Connected Mobility</h4>
+            
+            <p class="mt-2 text-gray-700 leading-relaxed">An interactive discussion on emerging research challenges, future directions, and collaboration opportunities in AI-native connected mobility.</p>
+            
+            
+
+            
+        </div>
+    </li>
+    
+    <li class="sm:grid sm:grid-cols-[11rem_1fr] sm:gap-6 py-5 px-3 sm:px-4 ">
+        <p class="text-sm font-semibold tabular-nums text-gray-600 sm:leading-7">12:20–12:30 PM</p>
+        <div class="min-w-0 mt-1 sm:mt-0">
+            <h3 class="text-lg font-bold leading-7 text-[#003366]">Closing Remarks</h3>
+
+            
+
+            
+        </div>
+    </li>
+    
+</ol>
+
+<p class="mt-6 text-sm text-gray-600 text-center">The program is subject to change.</p>
+
+
             </div>
         </section>
-
-        <!-- Workshop Description -->
-        <section class="py-16">
+        
+        <section id="about" class="py-10 sm:py-14 bg-gray-50" aria-labelledby="about-heading">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="workshop-card">
-                    <h2 class="text-3xl font-bold mb-6 text-gray-900">About the Workshop</h2>
-                    <div class="prose prose-lg dark:prose-invert max-w-none">
-                        The AI-native Connected Mobility (ACM) workshop addresses the co-design of
+                <h2 id="about-heading" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">About the Workshop</h2>
+                <div class="space-y-4 leading-relaxed [&>p]:mb-4">
+                    
+                    <p>The AI-native Connected Mobility (ACM) workshop addresses the co-design of
 artificial intelligence and communication systems for connected mobility.
 Vehicles, roadside units, and edge-cloud platforms increasingly operate as
 intelligent, cooperative agents, requiring integrated sensing,
-communication, and distributed intelligence.
-
-ACM'27 brings together researchers and practitioners at the intersection of
+communication, and distributed intelligence.</p>
+                    
+                    <p>ACM'27 brings together researchers and practitioners at the intersection of
 AI, vehicular communication, and mobility systems. The workshop emphasizes
-practical and scalable methods for AI-native connected mobility systems.
-
-Accepted workshop papers will be published in the IEEE CCNC 2027
-Conference Proceedings and submitted to IEEE Xplore.
-
+practical and scalable methods for AI-native connected mobility systems.</p>
+                    
+                    <p>Accepted workshop papers will be published in the IEEE CCNC 2027
+Conference Proceedings and submitted to IEEE Xplore.</p>
+                    
+                </div>
+                <h3 class="mt-8 mb-4 text-lg font-bold text-[#003366]">Topics</h3>
+                <div class="space-y-5">
+                    
+                    <div>
+                        <h4 class="font-semibold text-gray-900">1. AI and Foundation Models for Connected Mobility</h4>
+                        <ul class="mt-2 list-disc pl-5 space-y-1 text-gray-700">
+                            
+                            <li>LLMs and VLMs for connected mobility platforms</li>
+                            
+                            <li>Semantic reasoning over V2X messages and sensor streams</li>
+                            
+                            <li>Communication-efficient inference and split execution</li>
+                            
+                            <li>AI for driver interaction, planning, and decision support</li>
+                            
+                        </ul>
                     </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-gray-900">2. Cooperative Perception and Networked Decision-Making</h4>
+                        <ul class="mt-2 list-disc pl-5 space-y-1 text-gray-700">
+                            
+                            <li>V2V, V2I, and V2N cooperative perception</li>
+                            
+                            <li>Multimodal fusion across vehicles and infrastructure</li>
+                            
+                            <li>Real-time sensing-communication-compute pipelines</li>
+                            
+                            <li>Integrated sensing and communication for mobility</li>
+                            
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-gray-900">3. Infrastructure and Protocols for Scalable Mobility AI</h4>
+                        <ul class="mt-2 list-disc pl-5 space-y-1 text-gray-700">
+                            
+                            <li>AI-native protocol and cross-layer design</li>
+                            
+                            <li>Learning-based scheduling and resource orchestration</li>
+                            
+                            <li>Vehicle-edge-cloud AI workload orchestration</li>
+                            
+                            <li>6G and wide-area connectivity for mobility systems</li>
+                            
+                        </ul>
+                    </div>
+                    
                 </div>
             </div>
         </section>
-
-        <!-- Important Dates -->
-        <section id="important-dates" class="py-16 ccnc-section">
+        <section id="organizers" class="py-10 sm:py-14" aria-labelledby="organizers-heading">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-3xl font-bold mb-8 text-center text-gray-900">Important Dates</h2>
-                <div class="grid md:grid-cols-2 gap-6">
+                <h2 id="organizers-heading" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Organizers and Technical Program Committee</h2>
+                <h3 class="mb-4 text-lg font-bold text-[#003366]">Workshop Co-Chairs</h3>
+                <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-4">
                     
-                    <div class="date-card">
-                        <h3 class="font-semibold text-orange-900 dark:text-orange-300 mb-2">Workshop Papers Due</h3>
-                        <p class="text-lg font-medium text-orange-700 dark:text-orange-200">October 19, 2026</p>
-                        
-                        <p class="mt-1 text-sm font-semibold uppercase tracking-wide text-orange-600 dark:text-orange-400">Deadline Extended</p>
-                        
-                    </div>
+                    <li>
+                        <p class="font-semibold text-gray-900">Kyungtae (KT) Han</p>
+                        <p class="text-sm text-gray-600">Toyota Motor North America, USA</p>
+                        <a href="mailto:kt.han@toyota.com" class="text-sm break-all text-orange-700 underline hover:text-orange-900">kt.han@toyota.com</a>
+                    </li>
                     
-                    <div class="date-card">
-                        <h3 class="font-semibold text-orange-900 dark:text-orange-300 mb-2">Acceptance Notification</h3>
-                        <p class="text-lg font-medium text-orange-700 dark:text-orange-200">November 10, 2026</p>
-                        
-                    </div>
+                    <li>
+                        <p class="font-semibold text-gray-900">Ming Zhao</p>
+                        <p class="text-sm text-gray-600">Arizona State University, USA</p>
+                        <a href="mailto:mingzhao@asu.edu" class="text-sm break-all text-orange-700 underline hover:text-orange-900">mingzhao@asu.edu</a>
+                    </li>
                     
-                    <div class="date-card">
-                        <h3 class="font-semibold text-orange-900 dark:text-orange-300 mb-2">Final Camera Ready</h3>
-                        <p class="text-lg font-medium text-orange-700 dark:text-orange-200">November 23, 2026</p>
-                        
-                    </div>
+                    <li>
+                        <p class="font-semibold text-gray-900">Haoxin Wang</p>
+                        <p class="text-sm text-gray-600">Georgia State University, USA</p>
+                        <a href="mailto:haoxinwang@gsu.edu" class="text-sm break-all text-orange-700 underline hover:text-orange-900">haoxinwang@gsu.edu</a>
+                    </li>
                     
-                    <div class="date-card">
-                        <h3 class="font-semibold text-orange-900 dark:text-orange-300 mb-2">Workshop Date</h3>
-                        <p class="text-lg font-medium text-orange-700 dark:text-orange-200">January 12, 2027</p>
-                        
-                    </div>
+                    <li>
+                        <p class="font-semibold text-gray-900">Sanjeewa Herath</p>
+                        <p class="text-sm text-gray-600">Toyota Motor North America, USA</p>
+                        <a href="mailto:sanjeewa.herath@toyota.com" class="text-sm break-all text-orange-700 underline hover:text-orange-900">sanjeewa.herath@toyota.com</a>
+                    </li>
                     
-                    <div class="date-card">
-                        <h3 class="font-semibold text-orange-900 dark:text-orange-300 mb-2">IEEE CCNC 2027</h3>
-                        <p class="text-lg font-medium text-orange-700 dark:text-orange-200">January 9–12, 2027</p>
-                        
-                    </div>
+                </ul>
+                
+                <h3 class="mt-10 mb-4 text-lg font-bold text-[#003366]">Technical Program Committee</h3>
+                <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-3">
                     
-                </div>
+                    <li>
+                        <p class="font-semibold text-gray-900">Onur Altintas</p>
+                        <p class="text-sm text-gray-600">Toyota Motor North America, USA</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Luca Lusvarghi</p>
+                        <p class="text-sm text-gray-600">Universidad Miguel Hernandez de Elche, Spain</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Yi Ding</p>
+                        <p class="text-sm text-gray-600">University of Tennessee, Knoxville, USA</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Moinul Hossain</p>
+                        <p class="text-sm text-gray-600">George Mason University, USA</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Ke Wang</p>
+                        <p class="text-sm text-gray-600">University of North Carolina at Charlotte, USA</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Sidi Lu</p>
+                        <p class="text-sm text-gray-600">William & Mary, USA</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Lipeng Wan</p>
+                        <p class="text-sm text-gray-600">Georgia State University, USA</p>
+                    </li>
+                    
+                    <li>
+                        <p class="font-semibold text-gray-900">Genya Ishigaki</p>
+                        <p class="text-sm text-gray-600">San Jose State University, USA</p>
+                    </li>
+                    
+                </ul>
+                
+                <p class="mt-8 text-gray-700">Contact: <a href="mailto:kt.han@toyota.com" class="text-orange-700 underline hover:text-orange-900">kt.han@toyota.com</a></p>
             </div>
         </section>
-
-        <!-- Topics -->
-        <section class="py-16">
+        <section id="call-for-papers" class="py-10 sm:py-14 bg-gray-50" aria-labelledby="call-for-papers-heading">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="workshop-card">
-                    <h2 class="text-3xl font-bold mb-6 text-gray-900">Topics of Interest</h2>
-                    <p class="text-lg text-gray-700 dark:text-gray-300 mb-8 leading-relaxed">
-                        We welcome contributions that explore the design, deployment, and optimization of AI-native 
-                        systems for connected mobility, with a focus on how communication and intelligence are 
-                        co-designed to support safe, cooperative, and scalable transportation systems. Topics of 
-                        Interest include (but are not limited to):
-                    </p>
-                    <div class="space-y-8">
-                        
-                        <div>
-                            <h3 class="text-xl font-semibold text-orange-600 dark:text-orange-400 mb-4">1. AI and Foundation Models for Connected Mobility</h3>
-                            <ul class="space-y-3 ml-4">
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">LLMs and VLMs for connected mobility platforms</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Semantic reasoning over V2X messages and sensor streams</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Communication-efficient inference and split execution</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">AI for driver interaction, planning, and decision support</span>
-                                </li>
-                                
-                            </ul>
-                        </div>
-                        
-                        <div>
-                            <h3 class="text-xl font-semibold text-orange-600 dark:text-orange-400 mb-4">2. Cooperative Perception and Networked Decision-Making</h3>
-                            <ul class="space-y-3 ml-4">
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">V2V, V2I, and V2N cooperative perception</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Multimodal fusion across vehicles and infrastructure</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Real-time sensing-communication-compute pipelines</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Integrated sensing and communication for mobility</span>
-                                </li>
-                                
-                            </ul>
-                        </div>
-                        
-                        <div>
-                            <h3 class="text-xl font-semibold text-orange-600 dark:text-orange-400 mb-4">3. Infrastructure and Protocols for Scalable Mobility AI</h3>
-                            <ul class="space-y-3 ml-4">
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">AI-native protocol and cross-layer design</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Learning-based scheduling and resource orchestration</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">Vehicle-edge-cloud AI workload orchestration</span>
-                                </li>
-                                
-                                <li class="flex items-start">
-                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                                    <span class="text-gray-700 dark:text-gray-300">6G and wide-area connectivity for mobility systems</span>
-                                </li>
-                                
-                            </ul>
-                        </div>
-                        
+                <h2 id="call-for-papers-heading" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Call for Papers and Important Dates</h2>
+                <p class="mb-8 leading-relaxed text-gray-700">We welcome contributions that explore the design, deployment, and optimization of AI-native systems for connected mobility, with a focus on how communication and intelligence are co-designed to support safe, cooperative, and scalable transportation systems.</p>
+                <h3 id="important-dates" class="mb-3 text-lg font-bold text-[#003366]">Important Dates</h3>
+                <dl class="border-y border-gray-300 divide-y divide-gray-200">
+                    
+                    <div class="py-2 sm:grid sm:grid-cols-[1fr_1fr] sm:gap-6">
+                        <dt class="text-gray-700">Workshop Papers Due</dt>
+                        <dd class="font-semibold text-gray-900">October 19, 2026 <span class="font-normal text-sm text-gray-600">(Deadline Extended)</span></dd>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Submission Guidelines -->
-        <section id="submission" class="py-16 ccnc-section">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="workshop-card">
-                    <h2 class="text-3xl font-bold mb-6 text-gray-900">Submission Guidelines</h2>
-                    <div class="prose prose-lg dark:prose-invert max-w-none">
-                        The ACM'27 workshop is part of the IEEE CCNC 2027 workshop program. Prospective authors are
+                    
+                    <div class="py-2 sm:grid sm:grid-cols-[1fr_1fr] sm:gap-6">
+                        <dt class="text-gray-700">Acceptance Notification</dt>
+                        <dd class="font-semibold text-gray-900">November 10, 2026</dd>
+                    </div>
+                    
+                    <div class="py-2 sm:grid sm:grid-cols-[1fr_1fr] sm:gap-6">
+                        <dt class="text-gray-700">Final Camera Ready</dt>
+                        <dd class="font-semibold text-gray-900">November 23, 2026</dd>
+                    </div>
+                    
+                    <div class="py-2 sm:grid sm:grid-cols-[1fr_1fr] sm:gap-6">
+                        <dt class="text-gray-700">Workshop Date</dt>
+                        <dd class="font-semibold text-gray-900">January 12, 2027</dd>
+                    </div>
+                    
+                    <div class="py-2 sm:grid sm:grid-cols-[1fr_1fr] sm:gap-6">
+                        <dt class="text-gray-700">IEEE CCNC 2027</dt>
+                        <dd class="font-semibold text-gray-900">January 9–12, 2027</dd>
+                    </div>
+                    
+                </dl>
+                <h3 id="submission" class="mt-8 mb-3 text-lg font-bold text-[#003366]">Submission Guidelines</h3>
+                <div class="leading-relaxed text-gray-700 whitespace-normal">
+                    
+                    <p class="mb-4">The ACM'27 workshop is part of the IEEE CCNC 2027 workshop program. Prospective authors are
 invited to submit high-quality original technical papers for presentation at the workshop and
-publication in the IEEE CCNC 2027 Conference Proceedings and IEEE Xplore.
-
-<a href="https://edas.info/newPaper.php?c=35617&amp;track=139391" target="_blank" rel="noopener noreferrer" class="text-orange-600 hover:text-orange-700 underline font-medium">Submit via EDAS</a>.
-All submissions should be written in English and follow IEEE conference format (two-column,
+publication in the IEEE CCNC 2027 Conference Proceedings and IEEE Xplore.</p>
+                    
+                    <p class="mb-4">All submissions should be written in English and follow IEEE conference format (two-column,
 10-point font, US Letter). Maximum paper length is <strong>6 pages</strong>, including figures
 and references. Up to <strong>3 additional pages</strong> are allowed in the camera-ready version,
 with an over-length charge of US$100 per page. Papers exceeding 9 pages will not be accepted by EDAS.
-An author of each accepted paper must register for the workshop and present the paper at ACM'27.
-
-<a href="https://han-kt.github.io/acm2027/assets/cfp-flyer.pdf" target="_blank" rel="noopener noreferrer" class="text-orange-600 hover:text-orange-700 underline font-medium">Download CFP flyer (PDF)</a>.
-
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Organizers -->
-        <section id="organizers" class="py-16">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-3xl font-bold mb-8 text-center text-gray-900">Workshop Co-Chairs</h2>
-                <div class="grid md:grid-cols-2 gap-6">
-                    
-                    <div class="organizer-card">
-                        <h3 class="font-semibold text-lg text-gray-900 dark:text-white mb-2">Kyungtae (KT) Han</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-1">Toyota Motor North America, USA</p>
-                        
-                        <a href="mailto:kt.han@toyota.com" class="text-orange-600 dark:text-orange-400 hover:underline">
-                            kt.han@toyota.com
-                        </a>
-                    </div>
-                    
-                    <div class="organizer-card">
-                        <h3 class="font-semibold text-lg text-gray-900 dark:text-white mb-2">Ming Zhao</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-1">Arizona State University, USA</p>
-                        
-                        <a href="mailto:mingzhao@asu.edu" class="text-orange-600 dark:text-orange-400 hover:underline">
-                            mingzhao@asu.edu
-                        </a>
-                    </div>
-                    
-                    <div class="organizer-card">
-                        <h3 class="font-semibold text-lg text-gray-900 dark:text-white mb-2">Haoxin Wang</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-1">Georgia State University, USA</p>
-                        
-                        <a href="mailto:haoxinwang@gsu.edu" class="text-orange-600 dark:text-orange-400 hover:underline">
-                            haoxinwang@gsu.edu
-                        </a>
-                    </div>
-                    
-                    <div class="organizer-card">
-                        <h3 class="font-semibold text-lg text-gray-900 dark:text-white mb-2">Sanjeewa Herath</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-1">Toyota Motor North America, USA</p>
-                        
-                        <a href="mailto:sanjeewa.herath@toyota.com" class="text-orange-600 dark:text-orange-400 hover:underline">
-                            sanjeewa.herath@toyota.com
-                        </a>
-                    </div>
+An author of each accepted paper must register for the workshop and present the paper at ACM'27.</p>
                     
                 </div>
-            </div>
-        </section>
-
-        <!-- Keynote Speaker (Hidden for now) -->
-        
-
-        <!-- Program Committee -->
-        
-        <section class="py-16 ccnc-section">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-3xl font-bold mb-8 text-center text-gray-900">Program Committee</h2>
-                <div class="grid md:grid-cols-2 gap-4">
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Onur Altintas</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Toyota Motor North America, USA</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Luca Lusvarghi</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Universidad Miguel Hernandez de Elche, Spain</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Yi Ding</h3>
-                        <p class="text-gray-600 dark:text-gray-400">University of Tennessee, Knoxville, USA</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Moinul Hossain</h3>
-                        <p class="text-gray-600 dark:text-gray-400">George Mason University, USA</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Ke Wang</h3>
-                        <p class="text-gray-600 dark:text-gray-400">University of North Carolina at Charlotte, USA</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Sidi Lu</h3>
-                        <p class="text-gray-600 dark:text-gray-400">William & Mary, USA</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Lipeng Wan</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Georgia State University, USA</p>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-gray-700 rounded-lg p-4 border border-gray-200 dark:border-gray-600">
-                        <h3 class="font-semibold text-gray-900 dark:text-white">Genya Ishigaki</h3>
-                        <p class="text-gray-600 dark:text-gray-400">San Jose State University, USA</p>
-                    </div>
-                    
-                </div>
-            </div>
-        </section>
-        
-
-        <!-- Contact -->
-        <section class="py-16">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <div class="workshop-card">
-                    <h2 class="text-3xl font-bold mb-6 text-gray-900">Contact</h2>
-                    <div class="space-y-4">
-                        <p class="text-lg text-gray-700 dark:text-gray-300">
-                            <i class="fas fa-envelope mr-2"></i>
-                            <a href="mailto:kt.han@toyota.com" class="text-orange-600 dark:text-orange-400 hover:underline">
-                                kt.han@toyota.com
-                            </a>
-                        </p>
-                        
-                        <p class="text-lg text-gray-700 dark:text-gray-300">
-                            <i class="fas fa-globe mr-2"></i>
-                            <a href="https://han-kt.github.io/acm2027" class="text-orange-600 dark:text-orange-400 hover:underline" target="_blank">
-                                Workshop Website
-                            </a>
-                        </p>
-                        
-                    </div>
-                </div>
+                
+                <p class="mt-4"><a href="https://ccnc2027.ieee-ccnc.org/authors/call-workshop-papers" class="text-orange-700 underline hover:text-orange-900" target="_blank" rel="noopener noreferrer">IEEE CCNC 2027 call for workshop papers</a></p>
+                
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
     <footer class="bg-gray-900 text-white py-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p>&copy; 2025 Kyungtae (KT) Han. All rights reserved.</p>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2026 Kyungtae (KT) Han. All rights reserved.</p>
             <p class="mt-2 text-sm text-gray-400">Workshop website maintained by <a href="https://han-kt.github.io/" class="text-gray-200 underline decoration-gray-500 underline-offset-2 hover:text-white">Kyungtae (KT) Han</a>.</p>
         </div>
     </footer>
-
-    <script>
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-    </script>
 </body>
 </html>
