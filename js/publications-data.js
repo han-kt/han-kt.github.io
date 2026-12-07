@@ -1,7 +1,7 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-07 10:10:30
-// Total publications: 170
-// Breakdown: 78 conferences, 8 presentations, 21 journals, 60 patents, 3 books
+// Generated on 2026-12-07 10:56:02
+// Total publications: 242
+// Breakdown: 78 conferences, 8 presentations, 21 journals, 132 patents, 3 books
 
 // Comprehensive publications data from YAML files
 const publications = [
@@ -42,6 +42,209 @@ const publications = [
 ]
     },
     {
+        yaml_id: "CV_025",
+        title: "Systems and methods for generating personalized advanced driver assistance systems",
+        authors: "R. Gupta, A. Abdelraouf, and K. Han",
+        venue: "U.S. Patent 12 789 839, Nov. 10, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12789839B2/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "digital-twin",
+        "connected-autonomous-vehicles"
+]
+,
+        patent_number: "12789839"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-11-10"
+    },
+    {
+        yaml_id: "CV_005",
+        title: "Optimum Model Deployment Based on Energy Consumption",
+        authors: "D. Chen, Y. Chen, K. Han, and O. Altintas",
+        venue: "U.S. Patent 12 780 258, Nov. 3, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12780258"
+,
+        research_area: [
+        "energy-efficient-computing",
+        "edge-computing",
+        "design-tech"
+]
+,
+        patent_number: "12780258"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-11-03"
+    },
+    {
+        yaml_id: "CV_069",
+        title: "Systems, Methods, and Non-Transitory Computer-Readable Medium For Sharing Camera Views",
+        authors: "Y. Chen, D. Chen, H. Wang, and K. Han",
+        venue: "U.S. Patent 12 777 133, Oct. 27, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12777133"
+,
+        research_area: [
+        "edge-computing"
+]
+,
+        patent_number: "12777133"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-10-27"
+    },
+    {
+        yaml_id: "CV_080",
+        title: "Personalized Adaptive Cruise Control (P-ACC) Based on In-Cabin Data",
+        authors: "R. Gupta, Z. Wang, and K. Han",
+        venue: "U.S. Patent 12 752 780, Oct. 6, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12752780"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: "12752780"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-10-06"
+    },
+    {
+        yaml_id: "CV_012",
+        title: "Real-Time Risk Reasoning",
+        authors: "Y. Ma, A. Abdelraouf, R. Gupta, and K. Han",
+        venue: "U.S. Patent 12 746 915, Sep. 29, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12746915"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: "12746915"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-09-29"
+    },
+    {
+        yaml_id: "CV_077",
+        title: "Methods and Systems for Distributing High Definition Map Using Edge Device",
+        authors: "D. Chen, H. Wang, and K. Han",
+        venue: "U.S. Patent 12 742 661, Sep. 22, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12742661B2/en"
+,
+        research_area: [
+        "edge-computing",
+        "intelligent-transportation"
+]
+,
+        patent_number: "12742661"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-09-22"
+    },
+    {
+        yaml_id: "CV_023",
+        title: "Edge-Assisted Occlusion Mitigation",
+        authors: "Y. Chen, D. Chen, K. Han, and O. Altintas",
+        venue: "U.S. Patent 12 715 362, Aug. 25, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12715362"
+,
+        research_area: [
+        "edge-computing"
+]
+,
+        patent_number: "12715362"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-08-25"
+    },
+    {
+        yaml_id: "CV_066",
+        title: "System Framework for Selecting Computing Device to Perform Vehicle Applications with Cloud and Edge Computing",
+        authors: "H. Wang, D. Chen, R. Gupta, and K. Han",
+        venue: "U.S. Patent 12 717 613, Aug. 25, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12717613"
+,
+        research_area: [
+        "edge-computing",
+        "connected-autonomous-vehicles",
+        "intelligent-transportation",
+        "design-tech"
+]
+,
+        patent_number: "12717613"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-08-25"
+    },
+    {
+        yaml_id: "CV_090",
+        title: "Personalized Adaptive Cruise Control Based On Steady-State Operation",
+        authors: "Z. Zhao, Z. Wang, R. Gupta, K. Han, and P. Tiwari",
+        venue: "U.S. Patent 12 715 438, Aug. 25, 2026",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US12715438"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: "12715438"
+,
+        patent_type: "granted"
+,
+        grant_date: "2026-08-25"
+    },
+    {
         yaml_id: "CV_085",
         title: "Personalized vehicle lane change maneuver prediction",
         authors: "Z. Wang, K. Han, R. Gupta, and P. Tiwari",
@@ -50,7 +253,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12515678B2/en"
+        url: "https://patents.google.com/patent/US12515678"
 ,
         research_area: [
         "intelligent-transportation",
@@ -267,6 +470,363 @@ const publications = [
 ]
     },
     {
+        yaml_id: "CV_157",
+        title: "Systems and Methods for Controlling a Vehicle Using a Step-Driven Control and an Event-Driven Control",
+        authors: "K. Han, Y. Chen, N. Ammar, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_156",
+        title: "Systems and Method for Adaptive Vision-Language-Model-Based Reasoning",
+        authors: "Y. Chen, D. Chen, Q. Chen, Y. Liu, K. Han, and N. Ammar",
+        venue: "Provisional application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_155",
+        title: "Tonic Meta-Control for Adaptive Safety-Compute Allocation via Persistent Vigilance Dynamics",
+        authors: "K. Han, Y. Chen, N. Ammar, and O. Altintas",
+        venue: "Provisional application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_154",
+        title: "Multi-Agent Coordination Using Embedding-Matrix Similarity Measures",
+        authors: "A. Moradipari, T. Chen, K. Han, and N. Ammar",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_153",
+        title: "Headlight Control According to Predicted Environment",
+        authors: "R. Gupta, S. Mishra, K. Gilleo, N. Ammar, K. Han, T. Shimizu, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_152",
+        title: "Method and Apparatus for AI-ML Assisted CSI Compression of MIMO Channels",
+        authors: "K. Dimou, K. Han, and T. Shimizu",
+        venue: "Provisional application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_151",
+        title: "Systems and Methods for Requesting Location-Specific Memory Information from Surrounding Vehicles",
+        authors: "Z. Mo, S. Avedisov, A. Moradipari, S. Mishra, K. Han, and N. Ammar",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_150",
+        title: "Systems and Methods for Routing a Prompt to a Learning Model Using a Graph-Based Classifier",
+        authors: "T. Chen, A. Moradipari, M. Clifford, K. Han, N. Ammar, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_149",
+        title: "Systems and Methods for Classifying a Prompt Using Requirement Classifiers and Selecting a Learning Model",
+        authors: "T. Chen, A. Moradipari, M. Clifford, K. Han, N. Ammar, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_148",
+        title: "Systems and Methods for Selecting a Learning Model Using a Bag-of-Attributes Classifier",
+        authors: "T. Chen, A. Moradipari, M. Clifford, K. Han, N. Ammar, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_147",
+        title: "Systems and Methods for Classifying Information Using Domains and Voting, and Selecting a Learning Model",
+        authors: "T. Chen, A. Moradipari, M. Clifford, K. Han, N. Ammar, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_146",
+        title: "Dynamic Cooperative Vehicle Headlight Systems and Methods",
+        authors: "R. Gupta, S. Avedisov, A. Moradipari, K. Han, T. Shimizu, N. Ammar, and K. Gilleo",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_145",
+        title: "Memory-Augmented Contextual Annotation Using Persistent Embedding Feedback",
+        authors: "A. Moradipari, R. Gupta, K. Han, and N. Ammar",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_144",
+        title: "Adaptive Temporal Windowing for Remote Processing of Vehicle Event",
+        authors: "A. Moradipari, R. Gupta, K. Han, N. Ammar, and S. Ucar",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_143",
+        title: "Vehicle Operation Using Reward Training Without Ground Truth",
+        authors: "S. Bhupathiraju, M. Clifford, and K. Han",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_142",
+        title: "Out-of-Distribution Awareness Through Two-Stage Prompt Adaptation in Large Language Models",
+        authors: "S. Bhupathiraju, M. Clifford, and K. Han",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_141",
+        title: "Vehicle Operation Using Chain of Thought Reward Training",
+        authors: "S. Bhupathiraju, M. Clifford, and K. Han",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_140",
+        title: "Systems and Methods for a Hybrid Language Model with Improved Speed and Efficiency",
+        authors: "T. Chen, A. Moradipari, M. Clifford, K. Han, N. Ammar, and O. Altintas",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_139",
+        title: "Systems and Methods for Language-Model-Based Path Planning in a Mobile Autonomous System",
+        authors: "M. Clifford, S. Bhupathiraju, and K. Han",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_003",
+        title: "Generating Artificial Intelligence (AI) Content Based on Predicted Handover Time",
+        authors: "D. Chen, Y. Chen, Q. Chen, and K. Han",
+        venue: "US 2026/0316572",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260316572A1/en"
+,
+        research_area: [
+        "generative-ai",
+        "edge-computing",
+        "connected-autonomous-vehicles"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_007",
+        title: "Adaptive Road Sign Interpretation and Vehicle Response System",
+        authors: "R. Gupta, Y. Ma, A. Abdelraouf, and K. Han",
+        venue: "US 2026/0184342",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260184342A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_008",
+        title: "Context-Aware External Object Detection and Vehicle Guidance",
+        authors: "R. Gupta, Y. Ma, A. Abdelraouf, and K. Han",
+        venue: "US 2026/0184333",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260184333A1/en"
+,
+        research_area: [
+        "connected-autonomous-vehicles",
+        "intelligent-transportation",
+        "digital-twin",
+        "generative-ai"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_009",
+        title: "Computing a Multi-Dimensional Personalized Adaptive Cruise Control Parameter",
+        authors: "R. Gupta, A. Moradipari, A. Abdelraouf, and K. Han",
+        venue: "US 2026/0175841",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260175841A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_010",
+        title: "Advanced Driver Focus Tracking for Approaching Hazard",
+        authors: "R. Gupta, Q. Chen, Y. Ma, A. Abdelraouf, and K. Han",
+        venue: "US 2026/0159109",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260159109A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_011",
+        title: "Audio-Based Driver Assistance System for Enhanced Vehicle Safety",
+        authors: "R. Gupta, Q. Chen, Y. Ma, A. Abdelraouf, and K. Han",
+        venue: "US 2026/0159110",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260159110A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_013",
+        title: "Systems and Methods for Adaptive Cruise Control Based on Online Learning Preference",
+        authors: "A. Moradipari, R. Gupta, A. Abdelraouf, K. Han, S. Avedisov, O. Altintas, and J. Kenney",
+        venue: "US 2026/0131785",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20260131785A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
         yaml_id: "Han2026ITSWC",
         title: "Connected Scene-Aware Conversational Advanced Driver Assistance Systems",
         authors: "K. Han, Y. Chen, A. Moradipari, R. Gupta, N. Ammar, and O. Altintas",
@@ -286,7 +846,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12499555B2/en"
+        url: "https://patents.google.com/patent/US12499555"
 ,
         research_area: [
         "edge-computing",
@@ -309,7 +869,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12485911B2/en"
+        url: "https://patents.google.com/patent/US12485911"
 ,
         research_area: [
         "intelligent-transportation",
@@ -331,7 +891,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12466405B2/en"
+        url: "https://patents.google.com/patent/US12466405"
 ,
         research_area: [
         "intelligent-transportation",
@@ -354,7 +914,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12428033B2/en"
+        url: "https://patents.google.com/patent/US12428033"
 ,
         research_area: [
         "intelligent-transportation",
@@ -377,7 +937,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12415545B2/en"
+        url: "https://patents.google.com/patent/US12415545"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -400,7 +960,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12415539B2/en"
+        url: "https://patents.google.com/patent/US12415539"
 ,
         research_area: [
         "digital-twin",
@@ -423,7 +983,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12395411B1/en"
+        url: "https://patents.google.com/patent/US12395411"
 ,
         research_area: [
         "edge-computing"
@@ -444,7 +1004,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12387489B2/en"
+        url: "https://patents.google.com/patent/US12387489"
 ,
         research_area: [
         "edge-computing"
@@ -465,7 +1025,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12361829B2/en"
+        url: "https://patents.google.com/patent/US12361829"
 ,
         research_area: [
         "intelligent-transportation",
@@ -487,7 +1047,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12337867B2/en"
+        url: "https://patents.google.com/patent/US12337867"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -509,7 +1069,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12337859B2/en"
+        url: "https://patents.google.com/patent/US12337859"
 ,
         research_area: [
         "digital-twin",
@@ -531,7 +1091,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12263869B2/en"
+        url: "https://patents.google.com/patent/US12263869"
 ,
         research_area: [
         "intelligent-transportation",
@@ -553,7 +1113,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12187279B2/en"
+        url: "https://patents.google.com/patent/US12187279"
 ,
         research_area: [
         "generative-ai",
@@ -633,6 +1193,8 @@ const publications = [
         type_label: "Conference"
 ,
         url: "https://ieeexplore.ieee.org/document/11423796"
+,
+        pdf: "/publications/25_ITSC/Chen2025ITSC.pdf"
 ,
         research_area: [
         "intelligent-transportation",
@@ -777,6 +1339,323 @@ const publications = [
 ]
     },
     {
+        yaml_id: "CV_043",
+        title: "Collaborative Vehicle Navigation Using Dynamic and Contextual Message Sets",
+        authors: "K. Han, Y. Chen, R. Gupta, S. Ucar, J. Kenney, and O. Altintas",
+        venue: "Patent application",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_044",
+        title: "Driving Guidance via Context-Aware Inference Mechanism",
+        authors: "Y. Chen, D. Chen, K. Han, and O. Altintas",
+        venue: "Patent application",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_015",
+        title: "Systems and Methods for Computation Offloading Determination Using Multi-Modal User Input",
+        authors: "D. Doe, D. Chen, and K. Han",
+        venue: "US 2025/0138899",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250138899A1/en"
+,
+        research_area: [
+        "edge-computing",
+        "connected-autonomous-vehicles"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_017",
+        title: "Systems and Methods for Edge-Driven Object Detection for Resource Optimization",
+        authors: "D. Doe, D. Chen, and K. Han",
+        venue: "US 2025/0139913",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250139913A1/en"
+,
+        research_area: [
+        "edge-computing",
+        "energy-efficient-computing"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_021",
+        title: "Systems and Methods for Mixed Reality Applications with Selective Frame Transmission",
+        authors: "D. Doe, D. Chen, and K. Han",
+        venue: "US 2025/0139841",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250139841A1/en"
+,
+        research_area: [
+        "edge-computing",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_027",
+        title: "Controlling An Adaptive Cruise Control System",
+        authors: "A. Abdelraouf, R. Gupta, K. Han, T. Matusda, N. Merkel, M. Hill, S. Nola, O. Altintas, and J. Kenney",
+        venue: "US 2025/0121825",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250121825A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_031",
+        title: "Signal-Based Auto Gap Personalized Adaptive Cruise Control",
+        authors: "R. Gupta, A. Abdelraouf, K. Han, and S. Sheng",
+        venue: "US 2025/0256709",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250256709A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_033",
+        title: "Edge-Assisted Personalized High-Definition Map Delivery Based on Drivers' Interests",
+        authors: "D. Chen, Q. Chen, R. Gupta, and K. Han",
+        venue: "US 2025/0251251",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250251251A1/en"
+,
+        research_area: [
+        "edge-computing",
+        "intelligent-transportation",
+        "digital-twin",
+        "connected-autonomous-vehicles"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_034",
+        title: "Edge-Assisted Energy-Aware and Communication-Aware Dynamic Computational Task Offloading Strategy",
+        authors: "D. Chen, Q. Chen, R. Gupta, and K. Han",
+        venue: "US 2025/0291632",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250291632A1/en"
+,
+        research_area: [
+        "energy-efficient-computing",
+        "edge-computing",
+        "connected-autonomous-vehicles"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_035",
+        title: "Systems and Methods for Personalized Gap Preference Prediction",
+        authors: "A. Abdelraouf, R. Gupta, K. Han, H. Abdelkawy, and J. Knapp",
+        venue: "US 2025/0249902",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250249902A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_036",
+        title: "Systems and Methods for Obtaining Video Analytic Output",
+        authors: "Y. Chen, D. Chen, and K. Han",
+        venue: "US 2025/0292588",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250292588A1/en"
+,
+        research_area: [
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_037",
+        title: "Systems and Methods for Controlling a Vehicle Using Physiological Data of a Driver of the Vehicle",
+        authors: "R. Gupta, A. Abdelraouf, K. Han, and S. Sheng",
+        venue: "US 2025/0242809",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250242809A1/en"
+,
+        research_area: [
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_047",
+        title: "Systems and Methods for Estimating Remaining Range of a Vehicle",
+        authors: "D. Chen, Q. Chen, and K. Han",
+        venue: "US 2025/0130055",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250130055A1/en"
+,
+        research_area: [
+        "energy-efficient-computing",
+        "connected-autonomous-vehicles",
+        "digital-twin",
+        "intelligent-transportation"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_051",
+        title: "Personalized Takeover Prediction with Driver Tactile Inputs",
+        authors: "Z. Wang, R. Gupta, K. Han, and R. Du",
+        venue: "US 2025/0042444",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250042444A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_055",
+        title: "Vehicular Modifications Based on Occupant Health",
+        authors: "R. Gupta, H. Hada, and K. Han",
+        venue: "US 2025/0002027",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250002027A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_158",
+        title: "Systems and Methods for Active Road Surface Maintenance with Cloud-Based Mobility Digital Twin",
+        authors: "Z. Wang, R. Gupta, and K. Han",
+        venue: "US 2025/0376189",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250376189A1/en"
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_159",
+        title: "Systems and Methods for Predictive Driver Assistance",
+        authors: "R. Gupta, A. Abdelraouf, and K. Han",
+        venue: "US 2025/0340210",
+        year: 2025,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20250340210A1/en"
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
         yaml_id: "Han2025ITSWC1",
         title: "Real-Time Personalized Adaptive Cruise Control with Dynamic Gap Adjustment",
         authors: "K. Han, A. Abdelraouf, S. Mishra, R. Gupta, and O. Altintas",
@@ -803,7 +1682,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12091006B2/en"
+        url: "https://patents.google.com/patent/US12091006"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -825,7 +1704,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12083883B2/en"
+        url: "https://patents.google.com/patent/US12083883"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -848,7 +1727,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12080080B2/en"
+        url: "https://patents.google.com/patent/US12080080B2"
 ,
         research_area: [
         "digital-twin",
@@ -870,7 +1749,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12073332B2/en"
+        url: "https://patents.google.com/patent/US12073332"
 ,
         research_area: [
         "intelligent-transportation",
@@ -914,7 +1793,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US12036987B2/en"
+        url: "https://patents.google.com/patent/US12036987"
 ,
         research_area: [
         "intelligent-transportation",
@@ -937,7 +1816,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11948453B2/en"
+        url: "https://patents.google.com/patent/US11948453"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -961,7 +1840,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11926322B2/en"
+        url: "https://patents.google.com/patent/US11926322"
 ,
         research_area: [
         "intelligent-transportation",
@@ -984,7 +1863,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11904855B2/en"
+        url: "https://patents.google.com/patent/US11904855"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1007,7 +1886,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11878709B2/en"
+        url: "https://patents.google.com/patent/US11878709"
 ,
         research_area: [
         "digital-twin"
@@ -1028,7 +1907,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11872985B2/en"
+        url: "https://patents.google.com/patent/US11872985"
 ,
         research_area: [
         "digital-twin",
@@ -1050,7 +1929,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11869353B2/en"
+        url: "https://patents.google.com/patent/US11869353"
 ,
         research_area: [
         "digital-twin"
@@ -1269,6 +2148,189 @@ const publications = [
 ]
     },
     {
+        yaml_id: "CV_019",
+        title: "Cannabis Impairment Detection and Safety System for Vehicles",
+        authors: "R. Gupta, H. Abdelkawy, A. Abdelraouf, and K. Han",
+        venue: "US 2024/0346833",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240346833A1/en"
+,
+        research_area: [
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_059",
+        title: "ADHD Detection and Safety System for Vehicles",
+        authors: "R. Gupta, H. Abdelkawy, A. Abdelraouf, and K. Han",
+        venue: "US 2024/0343259",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240343259A1/en"
+,
+        research_area: [
+        "digital-twin",
+        "intelligent-transportation"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_061",
+        title: "Remote Control of Distance Between Transports",
+        authors: "R. Gupta, A. Abdelraouf, and K. Han",
+        venue: "US 2024/0308513",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240308513A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_063",
+        title: "Inverse Reinforcement Learning for Adaptive Cruise Control",
+        authors: "R. Gupta, A. Abdelraouf, and K. Han",
+        venue: "US 2024/0308514",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240308514A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_064",
+        title: "Recommended Following Gap Distance Based on Context",
+        authors: "R. Gupta, A. Abdelraouf, and K. Han",
+        venue: "US 2024/0308525",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240308525A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_067",
+        title: "Vehicle OTA Security Validation",
+        authors: "R. Gupta, H. Wang, D. Chen, and K. Han",
+        venue: "US 2024/0272892",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240272892A1/en"
+,
+        research_area: [
+        "connected-autonomous-vehicles",
+        "security",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_072",
+        title: "System and Method for Controlling a Cruise Control System of a Vehicle Using the Moods of One or More Occupants",
+        authors: "R. Gupta, Z. Wang, and K. Han",
+        venue: "US 2024/0166209",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240166209A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_073",
+        title: "Systems and Methods for Contribution-Aware Federated Learning",
+        authors: "Y. Chen, H. Wang, D. Chen, and K. Han",
+        venue: "US 2024/0127105",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240127105A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "edge-computing"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_078",
+        title: "Methods and Systems for Delivering Edge-Assisted Attention-Aware High Definition Map",
+        authors: "D. Chen, H. Wang, and K. Han",
+        venue: "US 2024/0035829",
+        year: 2024,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20240035829A1/en"
+,
+        research_area: [
+        "edge-computing",
+        "intelligent-transportation"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
         yaml_id: "CV_041",
         title: "Systems and methods for protecting a vehicle at an intersection",
         authors: "R. Gupta, Z. Wang, Y. Wang, K. Han, and P. Tiwari",
@@ -1277,7 +2339,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11851063B2/en"
+        url: "https://patents.google.com/patent/US11851063"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1300,7 +2362,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11827245B2/en"
+        url: "https://patents.google.com/patent/US11827245"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1323,7 +2385,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11787404B2/en"
+        url: "https://patents.google.com/patent/US11787404"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1345,7 +2407,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11776064B2/en"
+        url: "https://patents.google.com/patent/US11776064"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1368,7 +2430,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11705141B2/en"
+        url: "https://patents.google.com/patent/US11705141"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1390,7 +2452,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11697410B2/en"
+        url: "https://patents.google.com/patent/US11697410"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1413,7 +2475,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11661088B2/en"
+        url: "https://patents.google.com/patent/US11661088"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1436,7 +2498,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11634163B2/en"
+        url: "https://patents.google.com/patent/US11634163"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1459,7 +2521,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11597388B2/en"
+        url: "https://patents.google.com/patent/US11597388"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1883,6 +2945,61 @@ const publications = [
 ]
     },
     {
+        yaml_id: "CV_081",
+        title: "Cloud-Based Mobility Digital Twin for Human, Vehicle, and Traffic",
+        authors: "Z. Wang, R. Gupta, K. Han, and P. Tiwari",
+        venue: "US 2023/0367688",
+        year: 2023,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20230367688A1/en"
+,
+        research_area: [
+        "digital-twin",
+        "connected-autonomous-vehicles",
+        "intelligent-transportation"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_092",
+        title: "Personalized Vehicle Operation for Autonomous Driving With Inverse Reinforcement Learning",
+        authors: "Z. Zhao, Z. Wang, R. Gupta, K. Han, and P. Tiwari",
+        venue: "US 2023/0219569",
+        year: 2023,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20230219569A1/en"
+,
+        research_area: [
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_160",
+        title: "Apparatus and Method for Cooperative Escape Zone Detection",
+        authors: "R. Gupta, Z. Wang, K. Han, and P. Tiwari",
+        venue: "US 2023/0298469",
+        year: 2023,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20230298469A1/en"
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
         yaml_id: "Zhao2023TRB",
         title: "Driver Digital Twin for Online Prediction of Personalized Lane Change Behavior and Field Implementation",
         authors: "X. Zhao, Z. Wang, Z. Zhao, K. Han, R. Gupta, M. Barth, and G. Wu",
@@ -1900,7 +3017,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11433923B2/en"
+        url: "https://patents.google.com/patent/US11433923"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1922,7 +3039,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11398156B2/en"
+        url: "https://patents.google.com/patent/US11398156"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1945,7 +3062,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11328605B2/en"
+        url: "https://patents.google.com/patent/US11328605"
 ,
         research_area: [
         "intelligent-transportation",
@@ -1967,7 +3084,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11315421B2/en"
+        url: "https://patents.google.com/patent/US11315421"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -1990,7 +3107,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11284234B2/en"
+        url: "https://patents.google.com/patent/US11284234"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2013,7 +3130,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11257363B2/en"
+        url: "https://patents.google.com/patent/US11257363"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2036,7 +3153,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11234160B2/en"
+        url: "https://patents.google.com/patent/US11234160"
 ,
         research_area: [
         "digital-twin",
@@ -2059,7 +3176,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11222215B1/en"
+        url: "https://patents.google.com/patent/US11222215"
 ,
         research_area: [
         "digital-twin"
@@ -2080,7 +3197,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11214253B2/en"
+        url: "https://patents.google.com/patent/US11214253"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2343,6 +3460,48 @@ const publications = [
 ]
     },
     {
+        yaml_id: "CV_107",
+        title: "Methods and Systems for Rideshare Implicit Needs and Explicit Needs Personalization",
+        authors: "R. Gupta, Z. Wang, K. Han, and P. Tiwari",
+        venue: "US 2022/0318822",
+        year: 2022,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20220318822A1/en"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles",
+        "digital-twin"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
+        yaml_id: "CV_108",
+        title: "Vehicle Guard Rail System",
+        authors: "R. Gupta, Z. Wang, K. Han, and P. Tiwari",
+        venue: "US 2022/0297683",
+        year: 2022,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20220297683A1/en"
+,
+        research_area: [
+        "connected-autonomous-vehicles",
+        "digital-twin",
+        "intelligent-transportation"
+]
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
         yaml_id: "CV_095",
         title: "Systems and methods for providing guidance to vehicle drivers regarding predicted lane-change behavior of other vehicle drivers",
         authors: "Z. Shou, K. Han, Z. Wang, Y. Liu, and P. Tiwari",
@@ -2351,7 +3510,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11151880B1/en"
+        url: "https://patents.google.com/patent/US11151880"
 ,
         research_area: [
         "intelligent-transportation",
@@ -2374,7 +3533,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US11087623B1/en"
+        url: "https://patents.google.com/patent/US11087623"
 ,
         research_area: [
         "intelligent-transportation",
@@ -2397,7 +3556,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US10932135B2/en"
+        url: "https://patents.google.com/patent/US10932135"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2421,7 +3580,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US10893555B1/en"
+        url: "https://patents.google.com/patent/US10893555"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2782,6 +3941,40 @@ const publications = [
         type_label: "Presentation"
     },
     {
+        yaml_id: "CV_161",
+        title: "Techniques for Managing System Power Using Deferred Graphics Rendering",
+        authors: "N. Jeganathan, R. Poornachandran, P. Diefenbaugh, and K. Han",
+        venue: "U.S. Patent 10 025 372, Jul. 17, 2018",
+        year: 2018,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US10025372B2/en"
+,
+        patent_number: "10025372"
+,
+        patent_type: "granted"
+,
+        grant_date: "2018-07-17"
+    },
+    {
+        yaml_id: "CV_162",
+        title: "Polling Determination",
+        authors: "K. Han, P. Diefenbaugh, and S. Sharp",
+        venue: "U.S. Patent 9 619 411, Apr. 11, 2017",
+        year: 2017,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US9619411B2/en"
+,
+        patent_number: "9619411"
+,
+        patent_type: "granted"
+,
+        grant_date: "2017-04-11"
+    },
+    {
         yaml_id: "CV_127",
         title: "Techniques for managing system power using deferred graphics rendering",
         authors: "N. Jeganathan, R. Poornachandran, P. Diefenbaugh, and K. Han",
@@ -2790,7 +3983,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US9269121B2/en"
+        url: "https://patents.google.com/patent/US9269121"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -2811,7 +4004,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US9244551B2/en"
+        url: "https://patents.google.com/patent/US9244551"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -2848,7 +4041,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US9177534B2/en"
+        url: "https://patents.google.com/patent/US9177534"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -2869,7 +4062,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US9058422B2/en"
+        url: "https://patents.google.com/patent/US9058422"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -2890,7 +4083,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US9030482B2/en"
+        url: "https://patents.google.com/patent/US9030482"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -2964,7 +4157,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US8862906B2/en"
+        url: "https://patents.google.com/patent/US8862906"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -2977,6 +4170,40 @@ const publications = [
         grant_date: "2014-10-14"
     },
     {
+        yaml_id: "CV_163",
+        title: "Techniques for Aligning Frame Data",
+        authors: "M. Vasquez, R. Ranganathan, S. Kwa, T. Witter, K. Han, and P. Diefenbaugh",
+        venue: "U.S. Patent 8 823 721, Sep. 2, 2014",
+        year: 2014,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US8823721B2/en"
+,
+        patent_number: "8823721"
+,
+        patent_type: "granted"
+,
+        grant_date: "2014-09-02"
+    },
+    {
+        yaml_id: "CV_164",
+        title: "Display Update for a Wireless Display Device",
+        authors: "K. Han, G. Li, and S. Singh",
+        venue: "U.S. Patent 8 786 621, Jul. 22, 2014",
+        year: 2014,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US8786621B2/en"
+,
+        patent_number: "8786621"
+,
+        patent_type: "granted"
+,
+        grant_date: "2014-07-22"
+    },
+    {
         yaml_id: "CV_133",
         title: "Techniques for aligning frame data",
         authors: "M. Vasquez, R. Ranganathan, S. Kwa, T. Witter, K. Han, and P. Diefenbaugh",
@@ -2985,7 +4212,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US8643658B2/en"
+        url: "https://patents.google.com/patent/US8643658"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -3006,7 +4233,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US8525844B2/en"
+        url: "https://patents.google.com/patent/US8525844"
 ,
         research_area: [
         "energy-efficient-computing"
@@ -3044,13 +4271,28 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US8290439B2/en"
+        url: "https://patents.google.com/patent/US8290439"
 ,
         patent_number: "8290439"
 ,
         patent_type: "granted"
 ,
         grant_date: "2012-10-16"
+    },
+    {
+        yaml_id: "CV_165",
+        title: "Using Motion Change Detection to Reduce Power Consumption of Display Systems",
+        authors: "K. Han and Z. Fang",
+        venue: "US 2011/0078536",
+        year: 2011,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20110078536A1/en"
+,
+        patent_number: ""
+,
+        patent_type: "application"
     },
     {
         yaml_id: "CV_136",
@@ -3061,7 +4303,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US7734434B2/en"
+        url: "https://patents.google.com/patent/US7734434"
 ,
         patent_number: "7734434"
 ,
@@ -3116,6 +4358,21 @@ const publications = [
         pdf: "https://signal.ece.utexas.edu/~khan/paper/2008ICCDCS/han.pdf"
     },
     {
+        yaml_id: "CV_166",
+        title: "Arrangements for Monitoring and Controlling a Transmission Path",
+        authors: "K. Tinsley, C. Sreerama, S. Hall, M. Deisher, K. Slattery, and K. Han",
+        venue: "US 2008/0240266",
+        year: 2008,
+        type: "patent",
+        type_label: "Patent"
+,
+        url: "https://patents.google.com/patent/US20080240266A1/en"
+,
+        patent_number: ""
+,
+        patent_type: "application"
+    },
+    {
         yaml_id: "CV_137",
         title: "Apparatus for searching multipath in spread spectrum communications system and method thereof",
         authors: "I. Eo, K. Han, H. Jung, and K. Kim",
@@ -3124,7 +4381,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US7194018B2/en"
+        url: "https://patents.google.com/patent/US7194018"
 ,
         patent_number: "7194018"
 ,
@@ -3141,7 +4398,7 @@ const publications = [
         type: "patent",
         type_label: "Patent"
 ,
-        url: "https://patents.google.com/patent/US7127012B2/en"
+        url: "https://patents.google.com/patent/US7127012"
 ,
         patent_number: "7127012"
 ,
