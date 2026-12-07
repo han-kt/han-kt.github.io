@@ -1,5 +1,5 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-07 10:00:18
+// Generated on 2026-12-07 10:10:30
 // Total publications: 170
 // Breakdown: 78 conferences, 8 presentations, 21 journals, 60 patents, 3 books
 
@@ -1259,7 +1259,7 @@ const publications = [
         type: "journal",
         type_label: "Journal"
 ,
-        url: "https://ieeexplore.ieee.org/document/10398504"
+        url: "https://doi.org/10.1109/TIV.2024.3353253"
 ,
         research_area: [
         "digital-twin",
@@ -1759,7 +1759,7 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/10279417"
 ,
-        pdf: "/publications/23_ICC/p960-mallik.pdf"
+        pdf: "https://arxiv.org/pdf/2303.01509"
 ,
         research_area: [
         "energy-efficient-computing",
@@ -1798,7 +1798,7 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/10278954"
 ,
-        pdf: "/publications/23_ICC/p3277-xue.pdf"
+        pdf: "https://arxiv.org/pdf/2302.03204"
 ,
         research_area: [
         "edge-computing",
@@ -2103,9 +2103,7 @@ const publications = [
         type: "conference",
         type_label: "Conference"
 ,
-        url: "https://ieeexplore.ieee.org/document/9996947"
-,
-        pdf: "/publications/22_SEC/Poster_Enabling_High-Fidelity_and_Real-Time_Mobility_Digital_Twin_with_Edge_Computing.pdf"
+        url: "https://doi.org/10.1109/SEC54971.2022.00031"
 ,
         research_area: [
         "digital-twin",
@@ -2468,7 +2466,7 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/9564498"
 ,
-        pdf: "/publications/21_ITSC/ITSC_Published.pdf"
+        pdf: "https://lab-work.github.io/download/wang2021personalized.pdf"
 ,
         research_area: [
         "intelligent-transportation",
@@ -2504,9 +2502,9 @@ const publications = [
         type: "conference",
         type_label: "Conference"
 ,
-        url: "https://www.google.com/url?q=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F348430322_Motion_Estimation_of_Connected_and_Automated_Vehicles_under_Communication_Delay_and_Packet_Loss_of_V2X_Communications&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw2PC9CSYR_cFbVIoSCxf7Qa"
+        url: "https://doi.org/10.4271/2021-01-0107"
 ,
-        pdf: "/publications/21_SAE_WC/2021-01-0107.pdf"
+        pdf: "https://arxiv.org/pdf/2101.07756"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2536,7 +2534,7 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/9283462"
 ,
-        pdf: "/publications/20_SMC/SMC20_Published.pdf"
+        pdf: "https://arxiv.org/pdf/2008.13381"
 ,
         research_area: [
         "intelligent-transportation",
@@ -2612,7 +2610,7 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/9128938"
 ,
-        pdf: "/publications/20_VTC_Spring/VTC_Digital_Twin_Published.pdf"
+        pdf: "https://www.cert.ucr.edu/media/3736/download"
 ,
         research_area: [
         "digital-twin",
