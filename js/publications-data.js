@@ -1,5 +1,5 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-07 16:52:47
+// Generated on 2026-12-07 19:34:46
 // Total publications: 239
 // Breakdown: 78 conferences, 8 presentations, 21 journals, 129 patents, 3 books
 
@@ -435,7 +435,7 @@ const publications = [
     {
         yaml_id: "Xie2026TMC",
         title: "REAL: A Reinforcement Learning-based Intelligent Offloading Framework for Edge-Assisted MAR",
-        authors: "L. Xie, A. Mallik, D. Chen, K. Han, and Z. Han",
+        authors: "A. Mallik, D. Chen, K. Han, J. Xie, and Z. Han",
         venue: "IEEE Transactions on Mobile Computing",
         year: 2026,
         type: "journal",
