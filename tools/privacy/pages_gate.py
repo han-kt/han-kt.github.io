@@ -38,6 +38,23 @@ CONTENT_DENY = re.compile(
     re.I,
 )
 
+# Funding amounts are never public; programs and roles may be described. Web files may carry no
+# grant-sized money figure. PDFs include papers that discuss costs, so funding language must be nearby.
+MONEY = re.compile(
+    r"(?:\$|\bUSD\s?)\s?(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?\s?(?:[KMB]\b|thousand\b|million\b|billion\b))",
+    re.I,
+)
+FUNDING_CONTEXT = re.compile(
+    r"budget|funded|funding|\bgrant|sponsor|principal investigator|\bPI\b|program|technical champion",
+    re.I,
+)
+
+
+def has_funding_amount(text: str, pdf: bool = False) -> bool:
+    flat = " ".join(text.split()) if pdf else text
+    return any(not pdf or FUNDING_CONTEXT.search(flat[max(0, m.start() - 80):m.end() + 80])
+               for m in MONEY.finditer(flat))
+
 
 def main() -> None:
     root = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
@@ -57,11 +74,17 @@ def main() -> None:
                     handle.write(path.read_bytes())
                     handle.flush()
                     text = subprocess.run(["pdftotext", "-q", handle.name, "-"], capture_output=True).stdout
-                if CONTENT_DENY.search(text.decode(errors="replace")):
+                decoded = text.decode(errors="replace")
+                if CONTENT_DENY.search(decoded):
                     problems.append(rel + " (private marker)")
+                if has_funding_amount(decoded, pdf=True):
+                    problems.append(rel + " (funding amount)")  # never print the figure
             elif path.suffix.lower() in {".html", ".js", ".css", ".txt", ".svg", ".xml", ".json"}:
-                if CONTENT_DENY.search(path.read_text(errors="replace")):
+                content = path.read_text(errors="replace")
+                if CONTENT_DENY.search(content):
                     problems.append(rel + " (private marker)")
+                if has_funding_amount(content):
+                    problems.append(rel + " (funding amount)")
     if problems:
         print("privacy gate failed:", file=sys.stderr)
         for item in problems[:30]:

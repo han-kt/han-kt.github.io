@@ -31,6 +31,8 @@ jobs:
       artifact_name: ${{ steps.artifact.outputs.name }}
     steps:
       - uses: actions/checkout@v6
+      - name: Install the PDF text reader used by the gate
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Reject private paths and markers
         run: python3 tools/privacy/pages_gate.py .
       - name: Stage the public site without gate machinery
