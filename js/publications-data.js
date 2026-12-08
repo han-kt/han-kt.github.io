@@ -1,7 +1,7 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-07 11:28:12
-// Total publications: 242
-// Breakdown: 78 conferences, 8 presentations, 21 journals, 132 patents, 3 books
+// Generated on 2026-12-07 16:52:47
+// Total publications: 239
+// Breakdown: 78 conferences, 8 presentations, 21 journals, 129 patents, 3 books
 
 // Comprehensive publications data from YAML files
 const publications = [
@@ -481,28 +481,6 @@ const publications = [
         patent_type: "application"
     },
     {
-        yaml_id: "CV_156",
-        title: "Systems and Method for Adaptive Vision-Language-Model-Based Reasoning",
-        authors: "Y. Chen, D. Chen, Q. Chen, Y. Liu, K. Han, and N. Ammar",
-        venue: "Provisional application",
-        year: 2026,
-        type: "patent",
-        type_label: "Patent"
-,
-        patent_type: "application"
-    },
-    {
-        yaml_id: "CV_155",
-        title: "Tonic Meta-Control for Adaptive Safety-Compute Allocation via Persistent Vigilance Dynamics",
-        authors: "K. Han, Y. Chen, N. Ammar, and O. Altintas",
-        venue: "Provisional application",
-        year: 2026,
-        type: "patent",
-        type_label: "Patent"
-,
-        patent_type: "application"
-    },
-    {
         yaml_id: "CV_154",
         title: "Multi-Agent Coordination Using Embedding-Matrix Similarity Measures",
         authors: "A. Moradipari, T. Chen, K. Han, and N. Ammar",
@@ -518,17 +496,6 @@ const publications = [
         title: "Headlight Control According to Predicted Environment",
         authors: "R. Gupta, S. Mishra, K. Gilleo, N. Ammar, K. Han, T. Shimizu, and O. Altintas",
         venue: "Patent application",
-        year: 2026,
-        type: "patent",
-        type_label: "Patent"
-,
-        patent_type: "application"
-    },
-    {
-        yaml_id: "CV_152",
-        title: "Method and Apparatus for AI-ML Assisted CSI Compression of MIMO Channels",
-        authors: "K. Dimou, K. Han, and T. Shimizu",
-        venue: "Provisional application",
         year: 2026,
         type: "patent",
         type_label: "Patent"
@@ -1041,7 +1008,7 @@ const publications = [
     {
         yaml_id: "CV_001",
         title: "Systems and methods for communication-aware federated learning",
-        authors: "Y. Chan, D. Chen, H. Wang, and K. Han",
+        authors: "Y. Chen, D. Chen, H. Wang, and K. Han",
         venue: "U.S. Patent 12 337 867, Jun. 24, 2025",
         year: 2025,
         type: "patent",
@@ -1424,7 +1391,7 @@ const publications = [
     {
         yaml_id: "CV_027",
         title: "Controlling An Adaptive Cruise Control System",
-        authors: "A. Abdelraouf, R. Gupta, K. Han, T. Matusda, N. Merkel, M. Hill, S. Nola, O. Altintas, and J. Kenney",
+        authors: "A. Abdelraouf, R. Gupta, K. Han, T. Matsuda, N. Merkel, M. Hill, S. Nola, O. Altintas, and J. Kenney",
         venue: "US 2025/0121825",
         year: 2025,
         type: "patent",
@@ -1443,7 +1410,7 @@ const publications = [
     },
     {
         yaml_id: "CV_031",
-        title: "Signal-Based Auto Gap Personalized Adaptive Cruise Control",
+        title: "Signal-Based Auto Gap Personalized Adaptive Cruise Control Adjustment for Driver Comfort",
         authors: "R. Gupta, A. Abdelraouf, K. Han, and S. Sheng",
         venue: "US 2025/0256709",
         year: 2025,
@@ -1787,7 +1754,7 @@ const publications = [
     {
         yaml_id: "CV_024",
         title: "Student-T process personalized adaptive cruise control",
-        authors: "R. Gupta, Z. Wang, Y. Wang, K. Han, and P. Tiwari",
+        authors: "R. Gupta, Y. Wang, Z. Wang, K. Han, and P. Tiwari",
         venue: "U.S. Patent 12 036 987, Jul. 16, 2024",
         year: 2024,
         type: "patent",
@@ -1834,7 +1801,7 @@ const publications = [
     {
         yaml_id: "CV_028",
         title: "Hybrid deterministic override of probabilistic advanced driving assistance systems (ADAS)",
-        authors: "R. Gupta, Z. Wang, K. Han, and P. Tiwari",
+        authors: "R. Gupta, Y. Wang, Z. Wang, K. Han, and P. Tiwari",
         venue: "U.S. Patent 11 926 322, Mar. 12, 2024",
         year: 2024,
         type: "patent",
@@ -1901,7 +1868,7 @@ const publications = [
     {
         yaml_id: "CV_039",
         title: "Determining a setting for a cruise control",
-        authors: "K. Han, Z. Wang, P. Tiwari, J. Lenneman, E. Toshinori, M. Johnson, and C. Violetta",
+        authors: "K. Han, Z. Wang, P. Tiwari, J. Lenneman, T. Esaka, M. Johnson, and C. Violetta",
         venue: "U.S. Patent 11 872 985, Jan. 16, 2024",
         year: 2024,
         type: "patent",
@@ -2273,7 +2240,7 @@ const publications = [
     {
         yaml_id: "CV_072",
         title: "System and Method for Controlling a Cruise Control System of a Vehicle Using the Moods of One or More Occupants",
-        authors: "R. Gupta, Z. Wang, and K. Han",
+        authors: "R. Gupta, Z. Wang, K. Han, H. Abdelkawy, P. Li, S. Nagashima, and P. Gunaratne",
         venue: "US 2024/0166209",
         year: 2024,
         type: "patent",
@@ -3011,7 +2978,7 @@ const publications = [
     {
         yaml_id: "CV_076",
         title: "Systems and methods for long-term prediction of lane change maneuver",
-        authors: "Z. Shou, Y. Liu, K. Han, Z. Wang, and P. Tiwari",
+        authors: "Z. Shou, Z. Wang, K. Han, Y. Liu, and P. Tiwari",
         venue: "U.S. Patent 11 433 923, Sep. 6, 2022",
         year: 2022,
         type: "patent",
@@ -3191,7 +3158,7 @@ const publications = [
     {
         yaml_id: "CV_093",
         title: "Longitudinal motion control of connected and automated vehicles",
-        authors: "H. Kobayashi, K. Han, B. Kim, and R. Wang",
+        authors: "Z. Wang, H. Kobayashi, K. Han, and B. Kim",
         venue: "U.S. Patent 11 214 253, Jan. 4, 2022",
         year: 2022,
         type: "patent",
@@ -3550,7 +3517,7 @@ const publications = [
     {
         yaml_id: "CV_111",
         title: "Context system for providing cyber security for connected vehicles",
-        authors: "H. Kobayashi, K. Han, and X. Jiang",
+        authors: "K. Han, H. Kobayashi, and X. Jiang",
         venue: "U.S. Patent 10 932 135, Feb. 23, 2021",
         year: 2021,
         type: "patent",
@@ -4077,7 +4044,7 @@ const publications = [
     {
         yaml_id: "CV_131",
         title: "Hybrid display frame buffer for display subsystem",
-        authors: "K. Han, P. Diefenbaugh, S. Abhinkar, T. Kim, and S. Jeganathan",
+        authors: "K. Han, P. Diefenbaugh, T. Kim, N. Jeganathan, and S. Abhinkar",
         venue: "U.S. Patent 9 030 482, May. 12, 2015",
         year: 2015,
         type: "patent",
@@ -4151,7 +4118,7 @@ const publications = [
     {
         yaml_id: "CV_132",
         title: "Control of platform power consumption using coordination of platform power management and display power management",
-        authors: "S. Jeganathan, P. Diefenbaugh, K. Han, J. Liu, J. Bish, and P. Drews",
+        authors: "N. Jeganathan, P. Diefenbaugh, K. Han, J. Liu, J. Bish, and P. Drews",
         venue: "U.S. Patent 8 862 906, Oct. 14, 2014",
         year: 2014,
         type: "patent",
@@ -4206,7 +4173,7 @@ const publications = [
     {
         yaml_id: "CV_133",
         title: "Techniques for aligning frame data",
-        authors: "M. Vasquez, R. Ranganathan, S. Kwa, T. Witter, K. Han, and P. Diefenbaugh",
+        authors: "S. Kwa, M. Vasquez, R. Ranganathan, T. Witter, K. Han, and P. Diefenbaugh",
         venue: "U.S. Patent 8 643 658, Feb. 4, 2014",
         year: 2014,
         type: "patent",
@@ -4375,7 +4342,7 @@ const publications = [
     {
         yaml_id: "CV_137",
         title: "Apparatus for searching multipath in spread spectrum communications system and method thereof",
-        authors: "I. Eo, K. Han, H. Jung, and K. Kim",
+        authors: "K. Han, I. Eo, H. Jung, and K. Kim",
         venue: "U.S. Patent 7 194 018, Mar. 20, 2007",
         year: 2007,
         type: "patent",
