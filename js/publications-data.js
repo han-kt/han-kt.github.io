@@ -1,5 +1,5 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-10 18:12:21
+// Generated on 2026-12-10 18:16:21
 // Total publications: 239
 // Breakdown: 78 conferences, 8 presentations, 21 journals, 129 patents, 3 books
 
@@ -2675,7 +2675,7 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/10298469"
 ,
-        pdf: "https://openaccess.thecvf.com/content/CVPR2023W/AICity/papers/Ma_M2DAR_Multi-View_Multi-Scale_Driver_Action_Recognition_With_Vision_Transformer_CVPRW_2023_paper.pdf"
+        pdf: "https://arxiv.org/pdf/2307.09666"
 ,
         research_area: [
         "digital-twin",
