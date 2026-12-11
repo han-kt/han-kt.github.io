@@ -1,5 +1,5 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-07 19:34:46
+// Generated on 2026-12-10 18:12:21
 // Total publications: 239
 // Breakdown: 78 conferences, 8 presentations, 21 journals, 129 patents, 3 books
 
@@ -419,7 +419,7 @@ const publications = [
     {
         yaml_id: "Yan2026ICC",
         title: "Network-Aware Intelligent Task Distributor for Edge-Assisted Generative AI",
-        authors: "J. Yan, M. Talukder, D. Chen, K. Han, and L. Xie",
+        authors: "J. Yan, M. Talukder, D. Chen, K. Han, and J. Xie",
         venue: "IEEE International Conference on Communications (ICC), Glasgow, United Kingdom",
         year: 2026,
         type: "conference",
@@ -1930,7 +1930,7 @@ const publications = [
     {
         yaml_id: "Doe2024IV",
         title: "Enhancing AR/VR performance via optimized edge-based object detection for connected autonomous vehicles",
-        authors: "D. Doe, D. Chen, K. Han, L. Xie, and Z. Han",
+        authors: "D. Doe, D. Chen, K. Han, J. Xie, and Z. Han",
         venue: "2024 IEEE Intelligent Vehicles Symposium (IV), Jeju Island, Korea",
         year: 2024,
         type: "conference",
@@ -1988,7 +1988,7 @@ const publications = [
     {
         yaml_id: "Mallik2024ICC",
         title: "Unleashing the true power of age-of-information: Service aggregation in connected and autonomous vehicles",
-        authors: "A. Mallik, D. Chen, K. Han, L. Jiang, and Z. Han",
+        authors: "A. Mallik, D. Chen, K. Han, J. Xie, and Z. Han",
         venue: "IEEE International Conference on Communications (ICC): Mobile and Wireless Networks Symposium, Denver, CO, USA",
         year: 2024,
         type: "conference",
@@ -2651,15 +2651,13 @@ const publications = [
     {
         yaml_id: "Doe2023ICCC",
         title: "Real-time search-driven content delivery in vehicular networks for AR/VR-enabled autonomous vehicles",
-        authors: "D. Doe, D. Chen, K. Han, Y. Dai, L. Xie, and Z. Han",
+        authors: "D. Doe, D. Chen, K. Han, Y. Dai, J. Xie, and Z. Han",
         venue: "IEEE/CIC International Conference on Communications in China (ICCC), Dalian, China",
         year: 2023,
         type: "conference",
         type_label: "Conference"
 ,
         url: "https://ieeexplore.ieee.org/document/10233627"
-,
-        pdf: "https://openaccess.thecvf.com/content/CVPR2023W/AICity/papers/Ma_M2DAR_Multi-View_Multi-Scale_Driver_Action_Recognition_With_Vision_Transformer_CVPRW_2023_paper.pdf"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -2780,7 +2778,7 @@ const publications = [
     {
         yaml_id: "Mallik2023ICC",
         title: "EPAM: A Predictive Energy Model for Mobile AI",
-        authors: "A. Mallik, H. Wang, L. Xie, D. Chen, and K. Han",
+        authors: "A. Mallik, H. Wang, J. Xie, D. Chen, and K. Han",
         venue: "IEEE International Conference on Communications (ICC), Rome, Italy",
         year: 2023,
         type: "conference",
@@ -2799,7 +2797,7 @@ const publications = [
     {
         yaml_id: "Doe2023ICC",
         title: "High definition map data optimization for autonomous driving in vehicular named data networks",
-        authors: "D. Doe, D. Chen, H. Wang, K. Han, L. Xie, and Z. Han",
+        authors: "D. Doe, D. Chen, K. Han, H. Wang, J. Xie, and Z. Han",
         venue: "IEEE International Conference on Communications (ICC), Rome, Italy",
         year: 2023,
         type: "conference",
