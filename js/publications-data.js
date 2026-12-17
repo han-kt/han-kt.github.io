@@ -1,10 +1,29 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-10 18:16:21
-// Total publications: 239
-// Breakdown: 78 conferences, 8 presentations, 21 journals, 129 patents, 3 books
+// Generated on 2026-12-17 09:06:12
+// Total publications: 242
+// Breakdown: 80 conferences, 9 presentations, 21 journals, 129 patents, 3 books
 
 // Comprehensive publications data from YAML files
 const publications = [
+    {
+        yaml_id: "Akbari2027ICLR",
+        title: "Vertical Sliced Wasserstein Distances for Meta-Measures",
+        authors: "E. Akbari, A. Moradipari, K. Han, H. Pirsiavash, Y. Bai, R. Martin, and S. Kolouri",
+        venue: "The Fifteenth International Conference on Learning Representations (ICLR), California, USA",
+        year: 2027,
+        type: "conference",
+        type_label: "Conference"
+,
+        url: "https://arxiv.org/abs/2610.20743"
+,
+        pdf: "https://arxiv.org/pdf/2610.20743.pdf"
+,
+        note: "Accepted"
+,
+        research_area: [
+        "generative-ai"
+]
+    },
     {
         yaml_id: "Han2027ACM",
         title: "Same Hazard, Different Words: Evidence Before Action in AI-Native Connected Mobility",
@@ -20,6 +39,26 @@ const publications = [
         "connected-autonomous-vehicles",
         "generative-ai",
         "intelligent-transportation"
+]
+    },
+    {
+        yaml_id: "Wei2027WAMAD",
+        title: "PDB: Not All Drivers Are the Same – A Personalized Dataset for Understanding Driving Behavior",
+        authors: "C. Wei, Z. Qin, S. Li, Z. Zhang, X. Zhao, A. Abdelraouf, R. Gupta, K. Han, Z. Wang, M. Barth, and G. Wu",
+        venue: "1st Workshop on World Action Models for Autonomous Driving (WAM-AD) at IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), Lake Buena Vista, FL, USA",
+        year: 2027,
+        type: "conference",
+        type_label: "Conference"
+,
+        url: "https://arxiv.org/abs/2503.06477"
+,
+        pdf: "https://arxiv.org/pdf/2503.06477.pdf"
+,
+        note: "Accepted"
+,
+        research_area: [
+        "intelligent-transportation",
+        "connected-autonomous-vehicles"
 ]
     },
     {
@@ -40,6 +79,17 @@ const publications = [
         research_area: [
         "generative-ai"
 ]
+    },
+    {
+        yaml_id: "Han2027TRB",
+        title: "Ask Before You Act: Acquiring Missing Context for Cooperative Driving over A2A and MCP",
+        authors: "K. Han, D. Chen, S. Avedisov, N. Ammar, T. Shimizu, and O. Altintas",
+        venue: "Transportation Research Board (TRB) 2027 Annual Meeting",
+        year: 2027,
+        type: "presentation",
+        type_label: "Presentation"
+,
+        note: "Accepted"
     },
     {
         yaml_id: "CV_025",
