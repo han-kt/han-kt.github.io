@@ -1,15 +1,15 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-17 09:06:12
-// Total publications: 242
-// Breakdown: 80 conferences, 9 presentations, 21 journals, 129 patents, 3 books
+// Generated on 2026-12-18 15:39:58
+// Total publications: 241
+// Breakdown: 79 conferences, 9 presentations, 21 journals, 129 patents, 3 books
 
 // Comprehensive publications data from YAML files
 const publications = [
     {
         yaml_id: "Akbari2027ICLR",
         title: "Vertical Sliced Wasserstein Distances for Meta-Measures",
-        authors: "E. Akbari, A. Moradipari, K. Han, H. Pirsiavash, Y. Bai, R. Martin, and S. Kolouri",
-        venue: "The Fifteenth International Conference on Learning Representations (ICLR), California, USA",
+        authors: "E. Akbari, A. Moradipari, K. Han, H. Pirsiavash, Y. Bai, R. Diaz Martin, and S. Kolouri",
+        venue: "The Fifteenth International Conference on Learning Representations (ICLR)",
         year: 2027,
         type: "conference",
         type_label: "Conference"
@@ -78,6 +78,22 @@ const publications = [
 ,
         research_area: [
         "generative-ai"
+]
+    },
+    {
+        yaml_id: "Xie2026TMC",
+        title: "REAL: A Reinforcement Learning-based Intelligent Offloading Framework for Edge-Assisted MAR",
+        authors: "A. Mallik, D. Chen, K. Han, J. Xie, and Z. Han",
+        venue: "IEEE Transactions on Mobile Computing, vol. 26, no. 1, pp. 325–342",
+        year: 2027,
+        type: "journal",
+        type_label: "Journal"
+,
+        url: "https://ieeexplore.ieee.org/document/11714292/"
+,
+        research_area: [
+        "edge-computing",
+        "digital-twin"
 ]
     },
     {
@@ -344,8 +360,6 @@ const publications = [
         type: "conference",
         type_label: "Conference"
 ,
-        note: "Accepted"
-,
         research_area: [
         "generative-ai"
 ]
@@ -362,8 +376,6 @@ const publications = [
         url: "https://arxiv.org/abs/2609.01798"
 ,
         pdf: "https://arxiv.org/pdf/2609.01798.pdf"
-,
-        note: "Accepted"
 ,
         research_area: [
         "generative-ai",
@@ -384,8 +396,6 @@ const publications = [
 ,
         pdf: "https://arxiv.org/pdf/2510.02469.pdf"
 ,
-        note: "Accepted"
-,
         research_area: [
         "generative-ai",
         "intelligent-transportation",
@@ -400,8 +410,6 @@ const publications = [
         year: 2026,
         type: "conference",
         type_label: "Conference"
-,
-        note: "Accepted"
 ,
         research_area: [
         "edge-computing",
@@ -480,24 +488,6 @@ const publications = [
         research_area: [
         "edge-computing",
         "generative-ai"
-]
-    },
-    {
-        yaml_id: "Xie2026TMC",
-        title: "REAL: A Reinforcement Learning-based Intelligent Offloading Framework for Edge-Assisted MAR",
-        authors: "A. Mallik, D. Chen, K. Han, J. Xie, and Z. Han",
-        venue: "IEEE Transactions on Mobile Computing",
-        year: 2026,
-        type: "journal",
-        type_label: "Journal"
-,
-        url: "https://ieeexplore.ieee.org/document/11714292/"
-,
-        note: "Accepted"
-,
-        research_area: [
-        "edge-computing",
-        "digital-twin"
 ]
     },
     {
@@ -2633,6 +2623,8 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/10419285"
 ,
+        note: "Poster"
+,
         research_area: [
         "edge-computing",
         "generative-ai",
@@ -3237,6 +3229,8 @@ const publications = [
 ,
         url: "https://doi.org/10.1109/SEC54971.2022.00031"
 ,
+        note: "Poster"
+,
         research_area: [
         "digital-twin",
         "edge-computing",
@@ -3665,25 +3659,6 @@ const publications = [
         "connected-autonomous-vehicles",
         "intelligent-transportation",
         "digital-twin"
-]
-    },
-    {
-        yaml_id: "Wang2021WC",
-        title: "Motion estimation of connected and automated vehicles under communication delay and packet loss of V2X communications",
-        authors: "Z. Wang, K. Han, and P. Tiwari",
-        venue: "SAE World Congress (WC)",
-        year: 2021,
-        type: "conference",
-        type_label: "Conference"
-,
-        url: "https://doi.org/10.4271/2021-01-0107"
-,
-        pdf: "https://arxiv.org/pdf/2101.07756"
-,
-        research_area: [
-        "connected-autonomous-vehicles",
-        "digital-twin",
-        "intelligent-transportation"
 ]
     },
     {
