@@ -1,7 +1,7 @@
 // Modern Academic Homepage JavaScript
-// Generated on 2026-12-18 15:39:58
-// Total publications: 241
-// Breakdown: 79 conferences, 9 presentations, 21 journals, 129 patents, 3 books
+// Generated on 2026-12-23 17:29:22
+// Total publications: 243
+// Breakdown: 79 conferences, 10 presentations, 21 journals, 130 patents, 3 books
 
 // Comprehensive publications data from YAML files
 const publications = [
@@ -427,8 +427,6 @@ const publications = [
 ,
         pdf: "/publications/26_ITSC/Han2026ITSC.pdf"
 ,
-        note: "Presented"
-,
         research_area: [
         "intelligent-transportation",
         "connected-autonomous-vehicles",
@@ -447,8 +445,6 @@ const publications = [
         type_label: "Conference"
 ,
         url: "https://ieeexplore.ieee.org/document/11571305"
-,
-        note: "Poster"
 ,
         research_area: [
         "connected-autonomous-vehicles",
@@ -508,6 +504,17 @@ const publications = [
         "intelligent-transportation",
         "connected-autonomous-vehicles"
 ]
+    },
+    {
+        yaml_id: "CV_167",
+        title: "Systems and Method for Adaptive Vision-Language-Model-Based Reasoning",
+        authors: "Y. Chen, D. Chen, Q. Chen, Y. Liu, K. Han, and N. Ammar",
+        venue: "Patent application",
+        year: 2026,
+        type: "patent",
+        type_label: "Patent"
+,
+        patent_type: "application"
     },
     {
         yaml_id: "CV_157",
@@ -841,8 +848,15 @@ const publications = [
         year: 2026,
         type: "presentation",
         type_label: "Presentation"
-,
-        note: "Presented"
+    },
+    {
+        yaml_id: "Moradipari2026ITSWC",
+        title: "Collaborative Intelligence for Trip Planning Optimization",
+        authors: "A. Moradipari, T. Chen, K. Han, H. Wei, S. Ucar, N. Ammar, and O. Altintas",
+        venue: "2026 ITS World Congress (ITS-WC)",
+        year: 2026,
+        type: "presentation",
+        type_label: "Presentation"
     },
     {
         yaml_id: "CV_052",
@@ -2623,8 +2637,6 @@ const publications = [
 ,
         url: "https://ieeexplore.ieee.org/document/10419285"
 ,
-        note: "Poster"
-,
         research_area: [
         "edge-computing",
         "generative-ai",
@@ -3228,8 +3240,6 @@ const publications = [
         type_label: "Conference"
 ,
         url: "https://doi.org/10.1109/SEC54971.2022.00031"
-,
-        note: "Poster"
 ,
         research_area: [
         "digital-twin",
